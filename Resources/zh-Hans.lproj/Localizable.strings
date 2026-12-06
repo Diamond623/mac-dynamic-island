@@ -1,0 +1,1090 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%+.2fs</key>
+	<string>%+.2f 秒</string>
+	<key>%.2f s earlier</key>
+	<string>提前 %.2f 秒</string>
+	<key>%.2f s later</key>
+	<string>延后 %.2f 秒</string>
+	<key>%.2f seconds</key>
+	<string>%.2f 秒</string>
+	<key>%.2fs</key>
+	<string>%.2f 秒</string>
+	<key>%@ (Detected)</key>
+	<string>%@（已检测）</string>
+	<key>%@ (Online)</key>
+	<string>%@（在线）</string>
+	<key>%@ connected</key>
+	<string>已连接 %@</string>
+	<key>%@ is not downloaded for translation on this Mac.</key>
+	<string>尚未下载 %@ 的本机翻译语言包。</string>
+	<key>%@ is translated online only. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>%@ 仅支持在线翻译。开启“在线翻译”后，文本将发送给 MyMemory。</string>
+	<key>%@ now belongs to “%@”. “%@” has no shortcut.</key>
+	<string>%@ 现已分配给“%@”。“%@”尚未设置快捷键。</string>
+	<key>%@ of %@</key>
+	<string>%@ / %@</string>
+	<key>%@ · %@ · in %@</key>
+	<string>%@ · %@ · 位于 %@</string>
+	<key>%@ · in %@</key>
+	<string>%@ · 位于 %@</string>
+	<key>%@, %@ and %d more</key>
+	<string>%@、%@ 及另外 %d 项</string>
+	<key>%@. Press again to confirm.</key>
+	<string>%@。再按一次以确认。</string>
+	<key>%d W</key>
+	<string>%d 瓦</string>
+	<key>%d files</key>
+	<string>%d 个文件</string>
+	<key>%d hr</key>
+	<string>%d 小时</string>
+	<key>%d items</key>
+	<string>%d 项</string>
+	<key>%d min</key>
+	<string>%d 分钟</string>
+	<key>%d points</key>
+	<string>%d 点</string>
+	<key>%d pt</key>
+	<string>%d 点</string>
+	<key>%d%%</key>
+	<string>%d%%</string>
+	<key>0.3 s</key>
+	<string>0.3 秒</string>
+	<key>0.5 s</key>
+	<string>0.5 秒</string>
+	<key>1 item</key>
+	<string>1 项</string>
+	<key>A file from the drag could not be received.</key>
+	<string>未能接收拖入的某个文件。</string>
+	<key>About</key>
+	<string>关于</string>
+	<key>About %@</key>
+	<string>关于 %@</string>
+	<key>Accessibility</key>
+	<string>辅助功能</string>
+	<key>Acknowledgements…</key>
+	<string>致谢…</string>
+	<key>Add Lyric Line</key>
+	<string>添加一行歌词</string>
+	<key>Add Lyrics Folder…</key>
+	<string>添加歌词文件夹…</string>
+	<key>Add to Liked Songs</key>
+	<string>添加到喜欢的歌曲</string>
+	<key>Added to Shelf</key>
+	<string>已加入暂存架</string>
+	<key>AirDrop</key>
+	<string>隔空投送</string>
+	<key>AirDrop cannot send these files.</key>
+	<string>无法通过隔空投送发送这些文件。</string>
+	<key>AirDrop is not available on this Mac.</key>
+	<string>这台 Mac 无法使用隔空投送。</string>
+	<key>Album</key>
+	<string>专辑</string>
+	<key>All</key>
+	<string>全部</string>
+	<key>All Tracks</key>
+	<string>所有曲目</string>
+	<key>Allow MacDynamicIsland to control %@…</key>
+	<string>允许 Mac Dynamic Island 控制 %@…</string>
+	<key>Allowed</key>
+	<string>已允许</string>
+	<key>Already on the Shelf</key>
+	<string>已在暂存架中</string>
+	<key>Already switched on in the list? macOS may be holding a permission from an older copy of MacDynamicIsland. Select MacDynamicIsland, remove it with −, then switch Volume and Brightness off and on again.</key>
+	<string>已在列表中开启？macOS 可能保留了旧版 Mac Dynamic Island 的权限。选中 Mac Dynamic Island 并点减号移除，再关闭并重新开启“音量与亮度”。</string>
+	<key>Anything playing shows on the island, videos included.</key>
+	<string>所有正在播放的媒体都会显示在岛上，包括视频。</string>
+	<key>Apple Intelligence Settings…</key>
+	<string>Apple 智能设置…</string>
+	<key>Artist</key>
+	<string>艺人</string>
+	<key>Asks GitHub once an hour for the latest version. It sends nothing about you.</key>
+	<string>每小时向 GitHub 检查一次新版本，不发送个人信息。</string>
+	<key>Asks LRCLIB for tracks no local file matches. It sends the title, artist, album and length — nothing about you.</key>
+	<string>网易云歌曲优先向网易云查找歌词，未匹配时查询 LRCLIB。在线查询会发送歌名、艺人等曲目信息。</string>
+	<key>Asks for confirmation before acting.</key>
+	<string>执行前询问确认。</string>
+	<key>Asks macOS to leave MacDynamicIsland out of screenshots, recordings and screen sharing. Some sharing apps may still show it, so cover Clipboard and Translate before you share.</key>
+	<string>请求 macOS 在截屏、录屏和屏幕共享时隐藏 Mac Dynamic Island。部分共享应用仍可能显示它，请在共享前遮盖剪贴板和翻译内容。</string>
+	<key>Auto</key>
+	<string>自动</string>
+	<key>Automatic</key>
+	<string>自动</string>
+	<key>Automatic tints the card with the cover and reads the wallpaper behind it. With Reduce Transparency it is Solid.</key>
+	<string>“自动”会根据封面和背后的墙纸为卡片着色。开启“降低透明度”时，卡片将使用不透明背景。</string>
+	<key>Automation</key>
+	<string>自动化</string>
+	<key>Back to Player</key>
+	<string>返回播放器</string>
+	<key>Back to the current line</key>
+	<string>回到当前歌词</string>
+	<key>Battery Low</key>
+	<string>电量低</string>
+	<key>Battery Low, %d percent</key>
+	<string>电量低，剩余 %d%%</string>
+	<key>Before macOS 26 this Mac cannot translate lyrics itself. Turn on Translate Online to translate them.</key>
+	<string>macOS 26 之前的版本不支持本机翻译歌词。请开启“在线翻译”。</string>
+	<key>Before macOS 26 this Mac translates nothing itself: everything is sent to MyMemory over the internet.</key>
+	<string>macOS 26 之前的版本不支持本机翻译，所有待翻译文本都会通过互联网发送给 MyMemory。</string>
+	<key>Brightness %@</key>
+	<string>亮度 %@</string>
+	<key>Camera in use</key>
+	<string>摄像头使用中</string>
+	<key>Can't read the lyrics file for this song.</key>
+	<string>无法读取这首歌的歌词文件。</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Cancel Timer</key>
+	<string>取消计时器</string>
+	<key>Cannot be stored on this Mac.</key>
+	<string>无法储存在这台 Mac 上。</string>
+	<key>Card Size</key>
+	<string>卡片大小</string>
+	<key>Card Style</key>
+	<string>卡片样式</string>
+	<key>Charged</key>
+	<string>已充满</string>
+	<key>Charger Connected</key>
+	<string>已连接充电器</string>
+	<key>Charging</key>
+	<string>正在充电</string>
+	<key>Charging On Hold</key>
+	<string>已暂停充电</string>
+	<key>Charging over MagSafe, %d percent</key>
+	<string>正在通过 MagSafe 充电，电量 %d%%</string>
+	<key>Charging over USB-C, %d percent</key>
+	<string>正在通过 USB-C 充电，电量 %d%%</string>
+	<key>Charging, %d percent</key>
+	<string>正在充电，电量 %d%%</string>
+	<key>Check for Updates</key>
+	<string>检查更新</string>
+	<key>Check for Updates Automatically</key>
+	<string>自动检查更新</string>
+	<key>Check the spelling or try a new search.</key>
+	<string>请检查拼写或重新搜索。</string>
+	<key>Checking for updates…</key>
+	<string>正在检查更新…</string>
+	<key>Choose local lyrics…</key>
+	<string>选择本地歌词…</string>
+	<key>Clear</key>
+	<string>清除</string>
+	<key>Clear %d entries? Pinned items stay.</key>
+	<string>清除 %d 条记录？置顶项目将保留。</string>
+	<key>Clear 1 entry? Pinned items stay.</key>
+	<string>清除这 1 条记录？置顶项目将保留。</string>
+	<key>Clear Bindings and Timing Corrections</key>
+	<string>清除关联与时间调整</string>
+	<key>Clear Everything…</key>
+	<string>全部清除…</string>
+	<key>Clear History</key>
+	<string>清空历史记录</string>
+	<key>Clear Imported Lyrics</key>
+	<string>清除已导入的歌词</string>
+	<key>Clear Screenshots Folder</key>
+	<string>清空截屏文件夹</string>
+	<key>Clear Screenshots Folder (%@)</key>
+	<string>清空截屏文件夹（%@）</string>
+	<key>Clear Search</key>
+	<string>清除搜索</string>
+	<key>Click the island to open what’s playing.</key>
+	<string>点按灵动岛即可查看正在播放的内容。</string>
+	<key>Click the notch to open the panel. Open on Hover also opens it when the pointer rests there.</key>
+	<string>点按屏幕顶部的灵动岛即可打开面板。开启“悬停时打开”后，指针停在岛上也会打开面板。</string>
+	<key>Clipboard</key>
+	<string>剪贴板</string>
+	<key>Clipboard History</key>
+	<string>剪贴板历史记录</string>
+	<key>Clipboard history is off in Settings.</key>
+	<string>剪贴板历史记录已在设置中关闭。</string>
+	<key>Close Settings</key>
+	<string>关闭设置</string>
+	<key>Closes the panel</key>
+	<string>收起面板</string>
+	<key>Collapse</key>
+	<string>收起</string>
+	<key>Collecting…</key>
+	<string>正在收集…</string>
+	<key>Compact</key>
+	<string>紧凑</string>
+	<key>Connect Spotify Account…</key>
+	<string>连接 Spotify 账户…</string>
+	<key>Connect a charger soon, or turn on Low Power Mode.</key>
+	<string>请尽快连接充电器，或打开低电量模式。</string>
+	<key>Connect a charger soon.</key>
+	<string>请尽快连接充电器。</string>
+	<key>Connected</key>
+	<string>已连接</string>
+	<key>Connections</key>
+	<string>连接</string>
+	<key>Connect…</key>
+	<string>连接…</string>
+	<key>Controls and lyrics, no favorites</key>
+	<string>播放控制和歌词，不含收藏</string>
+	<key>Copied</key>
+	<string>已复制</string>
+	<key>Copied text and images will appear here.</key>
+	<string>复制的文本和图像会显示在这里。</string>
+	<key>Copied text is not kept. Copies are still checked for screenshots while Save Clipboard Screenshots is on.</key>
+	<string>不会保留复制的文本。开启“保存剪贴板中的截屏”时，仍会检查复制内容中是否有截屏。</string>
+	<key>Copied. It lists versions, settings and MacDynamicIsland's own log, and nothing you played, copied or translated.</key>
+	<string>已复制诊断信息，包含版本、设置和 Mac Dynamic Island 日志，不含播放、复制或翻译的内容。</string>
+	<key>Copies are not read or kept. Turning it off emptied the list.</key>
+	<string>不会读取或保留复制的内容。关闭此功能时已清空列表。</string>
+	<key>Copies of this kind appear here.</key>
+	<string>这类复制内容会显示在这里。</string>
+	<key>Copy</key>
+	<string>复制</string>
+	<key>Copy All Lyrics</key>
+	<string>复制全部歌词</string>
+	<key>Copy Diagnostics</key>
+	<string>复制诊断信息</string>
+	<key>Copy Entry</key>
+	<string>复制条目</string>
+	<key>Copy Line</key>
+	<string>复制此行</string>
+	<key>Copy Translation</key>
+	<string>复制译文</string>
+	<key>Copy as Plain Text</key>
+	<string>复制为纯文本</string>
+	<key>Could not reach GitHub. Try again later.</key>
+	<string>无法连接 GitHub，请稍后重试。</string>
+	<key>Couldn't read this file as text.</key>
+	<string>无法将此文件作为文本读取。</string>
+	<key>Couldn't read: %@</key>
+	<string>无法读取：%@</string>
+	<key>Cover</key>
+	<string>遮盖</string>
+	<key>Cover Clipboard Rows</key>
+	<string>遮盖剪贴板条目</string>
+	<key>Cover Translate Text</key>
+	<string>遮盖待翻译文本</string>
+	<key>Covered text shows as moving dots until you click it, and is covered again when the panel closes.</key>
+	<string>遮盖的文本会显示为移动的圆点。点按可查看，关闭面板后会再次遮盖。</string>
+	<key>Current Lyric</key>
+	<string>当前歌词</string>
+	<key>Current Track</key>
+	<string>当前曲目</string>
+	<key>Delete These Files</key>
+	<string>删除这些文件</string>
+	<key>Deselect</key>
+	<string>取消选择</string>
+	<key>Detect Language</key>
+	<string>检测语言</string>
+	<key>Disconnect</key>
+	<string>断开连接</string>
+	<key>Disconnect Spotify Account</key>
+	<string>断开 Spotify 账户</string>
+	<key>Disk not connected</key>
+	<string>磁盘未连接</string>
+	<key>Dismiss %@</key>
+	<string>关闭 %@</string>
+	<key>Display Brightness</key>
+	<string>显示器亮度</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Download MacDynamicIsland %@</key>
+	<string>下载 Mac Dynamic Island %@</string>
+	<key>Downloaded</key>
+	<string>已下载</string>
+	<key>Downloaded %@</key>
+	<string>已下载 %@</string>
+	<key>Downloading %@</key>
+	<string>正在下载 %@</string>
+	<key>Downloading %@, %d percent</key>
+	<string>正在下载 %@，已完成 %d%%</string>
+	<key>Downloading MacDynamicIsland %@…</key>
+	<string>正在下载 Mac Dynamic Island %@…</string>
+	<key>Downloads</key>
+	<string>下载</string>
+	<key>Drag files to the notch to keep them.</key>
+	<string>将文件拖到灵动岛即可暂存。</string>
+	<key>Drop files here to keep them handy.</key>
+	<string>将文件拖到这里即可暂存。</string>
+	<key>Duration</key>
+	<string>时长</string>
+	<key>Earlier</key>
+	<string>提前</string>
+	<key>Edit Lyrics</key>
+	<string>编辑歌词</string>
+	<key>Edit Lyrics for %@</key>
+	<string>编辑“%@”的歌词</string>
+	<key>Edit Lyrics…</key>
+	<string>编辑歌词…</string>
+	<key>Edited %@</key>
+	<string>已编辑 %@</string>
+	<key>Export LRC</key>
+	<string>导出 LRC 歌词</string>
+	<key>Favorite</key>
+	<string>收藏</string>
+	<key>Favorites, no sign-in</key>
+	<string>支持收藏，无需登录</string>
+	<key>Files</key>
+	<string>文件</string>
+	<key>Finding lyrics…</key>
+	<string>正在查找歌词…</string>
+	<key>Follow NetEase music rhythm</key>
+	<string>跟随网易云音乐节奏</string>
+	<key>Following your Mac: %@</key>
+	<string>跟随 Mac：%@</string>
+	<key>From another Mac</key>
+	<string>来自另一台 Mac</string>
+	<key>Full Battery</key>
+	<string>电量已满</string>
+	<key>Full Battery. You can unplug the charger.</key>
+	<string>电量已满，可以拔下充电器了。</string>
+	<key>Fully Charged</key>
+	<string>已充满电</string>
+	<key>General</key>
+	<string>通用</string>
+	<key>Get Current Lyric</key>
+	<string>获取当前歌词</string>
+	<key>Get Current Track</key>
+	<string>获取当前曲目</string>
+	<key>Get Started</key>
+	<string>开始使用</string>
+	<key>GitHub did not answer properly. Try again later.</key>
+	<string>GitHub 响应异常，请稍后重试。</string>
+	<key>GitHub is limiting checks right now. Try again in an hour.</key>
+	<string>GitHub 暂时限制了检查次数，请一小时后重试。</string>
+	<key>Goes back to the previous track.</key>
+	<string>返回上一首。</string>
+	<key>Headphones Connecting</key>
+	<string>正在连接耳机</string>
+	<key>Hidden</key>
+	<string>已隐藏</string>
+	<key>Hide</key>
+	<string>隐藏</string>
+	<key>Hide Lyrics</key>
+	<string>隐藏歌词</string>
+	<key>Hide Translation</key>
+	<string>隐藏译文</string>
+	<key>Hide from Screen Recording</key>
+	<string>录屏时隐藏</string>
+	<key>History</key>
+	<string>历史记录</string>
+	<key>History is kept in memory and empties when MacDynamicIsland quits. Keep Pinned Items saves only your pins, on this Mac.</key>
+	<string>历史记录保存在内存中，退出 Mac Dynamic Island 时清空。开启“保留置顶项目”后，只有置顶项目会保存在这台 Mac 上。</string>
+	<key>History keeps your last 20 translations in memory. Speak reads a translation aloud with the system voice.</key>
+	<string>最近 20 条翻译保存在内存中。点按“朗读”可使用系统语音朗读译文。</string>
+	<key>Hover Delay</key>
+	<string>悬停延迟</string>
+	<key>Image</key>
+	<string>图像</string>
+	<key>Images</key>
+	<string>图像</string>
+	<key>Images are kept in memory, like the rest of the history.</key>
+	<string>图像与其他历史记录一样，只保存在内存中。</string>
+	<key>Import Account from Keychain…</key>
+	<string>从钥匙串导入账户…</string>
+	<key>Import LRC File…</key>
+	<string>导入 LRC 歌词文件…</string>
+	<key>Import LRC…</key>
+	<string>导入 LRC 歌词…</string>
+	<key>In the player</key>
+	<string>播放器内显示</string>
+	<key>In use</key>
+	<string>使用中</string>
+	<key>Include Images</key>
+	<string>包含图像</string>
+	<key>Increase Contrast</key>
+	<string>增强对比度</string>
+	<key>Insert Line After</key>
+	<string>在下方插入一行</string>
+	<key>Install</key>
+	<string>安装</string>
+	<key>Installing…</key>
+	<string>正在安装…</string>
+	<key>Instrumental</key>
+	<string>纯音乐</string>
+	<key>Jumps the song to this line</key>
+	<string>跳到这行歌词对应的播放位置</string>
+	<key>Just now</key>
+	<string>刚刚</string>
+	<key>Keep History</key>
+	<string>保留历史记录</string>
+	<key>Keep Pinned Items</key>
+	<string>保留置顶项目</string>
+	<key>Keep on Shelf</key>
+	<string>保留在暂存架</string>
+	<key>Keyboard Brightness</key>
+	<string>键盘亮度</string>
+	<key>Keyboard Brightness %@</key>
+	<string>键盘亮度 %@</string>
+	<key>Keyboard Shortcuts</key>
+	<string>键盘快捷键</string>
+	<key>Kind</key>
+	<string>类型</string>
+	<key>LIVE</key>
+	<string>直播</string>
+	<key>Languages this Mac cannot translate itself, such as Uzbek, are sent to MyMemory over the internet.</key>
+	<string>这台 Mac 无法在本机翻译的语言（如乌兹别克语）会通过互联网发送给 MyMemory。</string>
+	<key>Later</key>
+	<string>稍后</string>
+	<key>Launch at Login</key>
+	<string>登录时启动</string>
+	<key>Launch at Login failed: %@</key>
+	<string>无法设置登录时启动：%@</string>
+	<key>Liked Songs</key>
+	<string>喜欢的歌曲</string>
+	<key>Line %d has a time MacDynamicIsland can't use.</key>
+	<string>第 %d 行的时间格式不受支持。</string>
+	<key>Line %d of this file has a time MacDynamicIsland can't read.</key>
+	<string>Mac Dynamic Island 无法读取此文件第 %d 行的时间。</string>
+	<key>Links</key>
+	<string>链接</string>
+	<key>Local Lyrics</key>
+	<string>本地歌词</string>
+	<key>Local Lyrics Library</key>
+	<string>本地歌词库</string>
+	<key>Lock Screen</key>
+	<string>锁定屏幕</string>
+	<key>Look Up Lyrics Online</key>
+	<string>在线查找歌词</string>
+	<key>Looking for lyrics…</key>
+	<string>正在查找歌词…</string>
+	<key>Low Battery Warning</key>
+	<string>低电量提醒</string>
+	<key>Lyric Band</key>
+	<string>双行歌词</string>
+	<key>Lyric Delay</key>
+	<string>歌词延迟</string>
+	<key>Lyric Timing</key>
+	<string>歌词时间</string>
+	<key>Lyrics</key>
+	<string>歌词</string>
+	<key>Lyrics Earlier</key>
+	<string>提前显示歌词</string>
+	<key>Lyrics Later</key>
+	<string>延后显示歌词</string>
+	<key>Lyrics Metadata</key>
+	<string>歌词信息</string>
+	<key>Lyrics Settings…</key>
+	<string>歌词设置…</string>
+	<key>Lyrics are off.</key>
+	<string>歌词已关闭。</string>
+	<key>Lyrics imported</key>
+	<string>已导入歌词</string>
+	<key>Lyrics stay on this Mac.</key>
+	<string>歌词保存在这台 Mac 上。</string>
+	<key>MacDynamicIsland %@</key>
+	<string>Mac Dynamic Island %@</string>
+	<key>MacDynamicIsland %@ is ready</key>
+	<string>Mac Dynamic Island %@ 已就绪</string>
+	<key>MacDynamicIsland can't update itself from this location.</key>
+	<string>Mac Dynamic Island 无法从当前位置更新。</string>
+	<key>MacDynamicIsland cannot read a player it is not allowed to control. Allow MacDynamicIsland under Privacy &amp; Security › Automation.</key>
+	<string>Mac Dynamic Island 需要控制播放器的权限才能读取播放信息。请在“隐私与安全性”中的“自动化”里允许 Mac Dynamic Island 控制播放器。</string>
+	<key>MacDynamicIsland can’t see the volume keys yet. Until it can, the Mac shows its own pop-up.</key>
+	<string>Mac Dynamic Island 暂时无法检测音量键，Mac 会显示系统音量提示。</string>
+	<key>MacDynamicIsland could not open your browser for Spotify sign-in.</key>
+	<string>Mac Dynamic Island 无法打开浏览器以登录 Spotify。</string>
+	<key>MacDynamicIsland couldn't open the downloaded update.</key>
+	<string>Mac Dynamic Island 无法打开下载的更新。</string>
+	<key>MacDynamicIsland couldn't reach GitHub.</key>
+	<string>Mac Dynamic Island 无法连接 GitHub。</string>
+	<key>MacDynamicIsland couldn't replace itself in its folder.</key>
+	<string>Mac Dynamic Island 无法在当前文件夹中替换自身。</string>
+	<key>MacDynamicIsland couldn’t reach Spotify.</key>
+	<string>Mac Dynamic Island 无法连接 Spotify。</string>
+	<key>MacDynamicIsland has been updated. Quit MacDynamicIsland and open it again to finish.</key>
+	<string>Mac Dynamic Island 已更新。请退出并重新打开 Mac Dynamic Island 以完成更新。</string>
+	<key>MacDynamicIsland has the permission but macOS isn’t passing it the volume and brightness keys yet. Switch Volume and Brightness off and on again; if that doesn’t help, restart the Mac.</key>
+	<string>Mac Dynamic Island 已获得权限，但 macOS 尚未传递音量与亮度按键。请关闭再开启“音量与亮度”。如果仍无效，请重新启动 Mac。</string>
+	<key>MacDynamicIsland is running.</key>
+	<string>Mac Dynamic Island 正在运行。</string>
+	<key>MacDynamicIsland is still starting up. Try again in a moment.</key>
+	<string>Mac Dynamic Island 正在启动，请稍后重试。</string>
+	<key>MacDynamicIsland is up to date</key>
+	<string>Mac Dynamic Island 已是最新版本</string>
+	<key>MacDynamicIsland restarts when it is done.</key>
+	<string>安装完成后，Mac Dynamic Island 会重新启动。</string>
+	<key>MacDynamicIsland's Now Playing reader answered with nothing while a player was playing. Only Music and Spotify can be seen.</key>
+	<string>播放器正在播放，但 Mac Dynamic Island 的“正在播放”读取器返回了空结果。目前只能识别“音乐”和 Spotify。</string>
+	<key>MacDynamicIsland's Now Playing reader could not start. Only Music and Spotify can be seen.</key>
+	<string>Mac Dynamic Island 的“正在播放”读取器未能启动，目前只能识别“音乐”和 Spotify。</string>
+	<key>MacDynamicIsland's Now Playing reader kept stopping. Only Music and Spotify can be seen.</key>
+	<string>Mac Dynamic Island 的“正在播放”读取器多次停止，目前只能识别“音乐”和 Spotify。</string>
+	<key>MagSafe</key>
+	<string>MagSafe</string>
+	<key>Microphone</key>
+	<string>麦克风</string>
+	<key>Microphone Muted</key>
+	<string>麦克风已静音</string>
+	<key>Microphone and Camera</key>
+	<string>麦克风与摄像头</string>
+	<key>Microphone and camera in use</key>
+	<string>麦克风和摄像头使用中</string>
+	<key>Microphone in use</key>
+	<string>麦克风使用中</string>
+	<key>Microphone in use, muted</key>
+	<string>麦克风使用中，已静音</string>
+	<key>More Info…</key>
+	<string>更多信息…</string>
+	<key>More Lyrics Options</key>
+	<string>更多歌词选项</string>
+	<key>Move until the line lights with the voice.</key>
+	<string>调整时间，直到歌词随人声亮起。</string>
+	<key>Moved %d files to the Trash.</key>
+	<string>已将 %d 个文件移到废纸篓。</string>
+	<key>Moved 1 file to the Trash.</key>
+	<string>已将 1 个文件移到废纸篓。</string>
+	<key>Music</key>
+	<string>音乐</string>
+	<key>Music Only</key>
+	<string>仅显示音乐</string>
+	<key>Music volume</key>
+	<string>音乐音量</string>
+	<key>Mute Microphone</key>
+	<string>将麦克风静音</string>
+	<key>Muted</key>
+	<string>已静音</string>
+	<key>Needs Show Lyrics</key>
+	<string>需先开启“显示歌词”</string>
+	<key>Needs your approval in Login Items.</key>
+	<string>需要在“登录项”中批准。</string>
+	<key>Negative shows lyrics earlier; positive, later.</key>
+	<string>负值提前显示歌词，正值延后显示。</string>
+	<key>New Tracks</key>
+	<string>新曲目</string>
+	<key>Next Track</key>
+	<string>下一首</string>
+	<key>No Dock or menu-bar icon. Click the notch or press %@ to come back.</key>
+	<string>Mac Dynamic Island 在程序坞和菜单栏中没有图标。点按灵动岛或按 %@ 即可返回。</string>
+	<key>No Dock or menu-bar icon. Click the notch to come back.</key>
+	<string>Mac Dynamic Island 在程序坞和菜单栏中没有图标。点按灵动岛即可返回。</string>
+	<key>No Files</key>
+	<string>没有文件</string>
+	<key>No Images</key>
+	<string>没有图像</string>
+	<key>No Links</key>
+	<string>没有链接</string>
+	<key>No Results for “%@”</key>
+	<string>没有找到“%@”</string>
+	<key>No Text</key>
+	<string>没有文本</string>
+	<key>No lyrics for live audio.</key>
+	<string>直播音频没有歌词。</string>
+	<key>No lyrics for this song</key>
+	<string>这首歌没有歌词</string>
+	<key>No lyrics found for this song.</key>
+	<string>没有找到这首歌的歌词。</string>
+	<key>No lyrics on this Mac.</key>
+	<string>这台 Mac 上没有歌词。</string>
+	<key>No output devices.</key>
+	<string>没有输出设备。</string>
+	<key>No translations yet</key>
+	<string>暂无译文</string>
+	<key>None</key>
+	<string>无</string>
+	<key>Not Charging</key>
+	<string>未充电</string>
+	<key>Not allowed</key>
+	<string>未允许</string>
+	<key>Not asked yet</key>
+	<string>尚未请求</string>
+	<key>Nothing but update checks leaves your Mac unasked.</key>
+	<string>除检查更新外，只有在你启用相应功能后才会从 Mac 发送数据。</string>
+	<key>Nothing is playing.</key>
+	<string>当前没有播放内容。</string>
+	<key>Now</key>
+	<string>现在</string>
+	<key>Now Playing</key>
+	<string>正在播放</string>
+	<key>Now Playing reader</key>
+	<string>“正在播放”读取器</string>
+	<key>Off</key>
+	<string>关闭</string>
+	<key>On Hold</key>
+	<string>已暂停</string>
+	<key>On this Mac</key>
+	<string>在这台 Mac 上</string>
+	<key>On time</key>
+	<string>同步</string>
+	<key>Online</key>
+	<string>在线</string>
+	<key>Online translation is not reachable right now.</key>
+	<string>暂时无法连接在线翻译服务。</string>
+	<key>Only Music and Spotify can be seen right now.</key>
+	<string>目前只能识别“音乐”和 Spotify。</string>
+	<key>Only the first %@ characters were kept.</key>
+	<string>仅保留了前 %@ 个字符。</string>
+	<key>Only the first %@ characters were translated online.</key>
+	<string>仅在线翻译了前 %@ 个字符。</string>
+	<key>Open</key>
+	<string>打开</string>
+	<key>Open %@</key>
+	<string>打开 %@</string>
+	<key>Open Automation Settings…</key>
+	<string>打开自动化设置…</string>
+	<key>Open Login Items…</key>
+	<string>打开登录项…</string>
+	<key>Open Lyrics Folder</key>
+	<string>打开歌词文件夹</string>
+	<key>Open Privacy &amp; Security…</key>
+	<string>打开隐私与安全性…</string>
+	<key>Open Privacy Settings</key>
+	<string>打开隐私设置</string>
+	<key>Open Settings</key>
+	<string>打开设置</string>
+	<key>Open With</key>
+	<string>打开方式</string>
+	<key>Open on Hover</key>
+	<string>悬停时打开</string>
+	<key>Open the panel</key>
+	<string>打开面板</string>
+	<key>Opens MacDynamicIsland's panel at the notch.</key>
+	<string>打开屏幕顶部的 Mac Dynamic Island 面板。</string>
+	<key>Opens MacDynamicIsland's panel with the lyrics page for whatever is playing.</key>
+	<string>打开 Mac Dynamic Island 面板并显示当前播放曲目的歌词。</string>
+	<key>Opens the full lyrics</key>
+	<string>打开完整歌词</string>
+	<key>Opens the panel</key>
+	<string>打开面板</string>
+	<key>Other Services</key>
+	<string>其他服务</string>
+	<key>Output</key>
+	<string>输出</string>
+	<key>Output Button</key>
+	<string>输出设备按钮</string>
+	<key>Output Button puts the sound output menu in the player. Lyric Band is the sung line and the next one, under the title.</key>
+	<string>“输出设备按钮”在播放器中显示声音输出菜单。“双行歌词”在歌名下方显示当前歌词和下一行。</string>
+	<key>Page %d of %d, %@</key>
+	<string>第 %d 页，共 %d 页，%@</string>
+	<key>Pages</key>
+	<string>页面</string>
+	<key>Panel Width</key>
+	<string>面板宽度</string>
+	<key>Paste</key>
+	<string>粘贴</string>
+	<key>Pause</key>
+	<string>暂停</string>
+	<key>Pause Stopwatch</key>
+	<string>暂停秒表</string>
+	<key>Pause Timer</key>
+	<string>暂停计时器</string>
+	<key>Paused</key>
+	<string>已暂停</string>
+	<key>Permission</key>
+	<string>权限</string>
+	<key>Pin</key>
+	<string>置顶</string>
+	<key>Pinned</key>
+	<string>已置顶</string>
+	<key>Play</key>
+	<string>播放</string>
+	<key>Play or Pause</key>
+	<string>播放或暂停</string>
+	<key>Playback Position</key>
+	<string>播放进度</string>
+	<key>Players on This Mac</key>
+	<string>这台 Mac 上的播放器</string>
+	<key>Playing</key>
+	<string>正在播放</string>
+	<key>Power adapter connected</key>
+	<string>已连接电源适配器</string>
+	<key>Power adapter connected, charged, %d percent</key>
+	<string>已接入电源，已充满，电量 %d%%</string>
+	<key>Power adapter connected, charging on hold, %d percent</key>
+	<string>已接入电源，充电已暂停，电量 %d%%</string>
+	<key>Power adapter connected, not charging, %d percent</key>
+	<string>已接入电源，未充电，电量 %d%%</string>
+	<key>Previous Track</key>
+	<string>上一首</string>
+	<key>Privacy</key>
+	<string>隐私</string>
+	<key>Quick Look</key>
+	<string>快速查看</string>
+	<key>Quit %@</key>
+	<string>退出 %@</string>
+	<key>Quit %@…</key>
+	<string>退出 %@…</string>
+	<key>Quit App…</key>
+	<string>退出应用…</string>
+	<key>Quit MacDynamicIsland</key>
+	<string>退出 Mac Dynamic Island</string>
+	<key>Quit MacDynamicIsland, then replace it in Applications with the new version.</key>
+	<string>请退出 Mac Dynamic Island，然后用新版本替换“应用程序”中的 Mac Dynamic Island。</string>
+	<key>Received %@ by AirDrop</key>
+	<string>已通过隔空投送收到 %@</string>
+	<key>Recent</key>
+	<string>最近</string>
+	<key>Records a new shortcut. Press Delete to clear it, Escape to cancel.</key>
+	<string>录制新快捷键。按 Delete 清除，按 Esc 取消。</string>
+	<key>Reduce Motion</key>
+	<string>减弱动态效果</string>
+	<key>Reduce Transparency</key>
+	<string>降低透明度</string>
+	<key>Rehearsal: update from a local folder</key>
+	<string>测试：从本地文件夹更新</string>
+	<key>Release to add to the Shelf</key>
+	<string>松开以加入暂存架</string>
+	<key>Remove</key>
+	<string>移除</string>
+	<key>Remove %@</key>
+	<string>移除 %@</string>
+	<key>Remove 1 item? Its file is untouched.</key>
+	<string>移除这 1 项？原文件将保留。</string>
+	<key>Remove All</key>
+	<string>全部移除</string>
+	<key>Remove Entry</key>
+	<string>移除条目</string>
+	<key>Remove Local Binding</key>
+	<string>移除本地关联</string>
+	<key>Remove Lyric Line</key>
+	<string>移除此行歌词</string>
+	<key>Remove all %d items? Files are untouched.</key>
+	<string>移除全部 %d 项？原文件将保留。</string>
+	<key>Remove from Favorites</key>
+	<string>取消收藏</string>
+	<key>Remove from Liked Songs</key>
+	<string>从喜欢的歌曲中移除</string>
+	<key>Remove from Shelf</key>
+	<string>从暂存架移除</string>
+	<key>Repeat: %@</key>
+	<string>重复播放：%@</string>
+	<key>Report a Problem…</key>
+	<string>报告问题…</string>
+	<key>Rescan Local Lyrics</key>
+	<string>重新扫描本地歌词</string>
+	<key>Reset Lyric Delay</key>
+	<string>重置歌词延迟</string>
+	<key>Reset Lyric Timing</key>
+	<string>重置歌词时间</string>
+	<key>Reset Stopwatch</key>
+	<string>重置秒表</string>
+	<key>Rest as Banner</key>
+	<string>默认收起为横幅</string>
+	<key>Restarting MacDynamicIsland…</key>
+	<string>正在重新启动 Mac Dynamic Island…</string>
+	<key>Restore Default Shortcuts</key>
+	<string>恢复默认快捷键</string>
+	<key>Resume</key>
+	<string>继续</string>
+	<key>Resume Stopwatch</key>
+	<string>继续秒表</string>
+	<key>Resume Timer</key>
+	<string>继续计时</string>
+	<key>Returns the lyric line playing right now, if MacDynamicIsland has words for the track.</key>
+	<string>如果当前曲目有歌词，返回此时正在演唱的一行。</string>
+	<key>Returns the track and artist MacDynamicIsland is showing.</key>
+	<string>返回 Mac Dynamic Island 当前显示的曲目和艺人。</string>
+	<key>Save Clipboard Screenshots</key>
+	<string>保存剪贴板中的截屏</string>
+	<key>Save Copy</key>
+	<string>保存副本</string>
+	<key>Screenshots</key>
+	<string>截屏</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search Again</key>
+	<string>重新搜索</string>
+	<key>Search Online</key>
+	<string>在线搜索</string>
+	<key>Seconds</key>
+	<string>秒</string>
+	<key>Select</key>
+	<string>选择</string>
+	<key>Selected</key>
+	<string>已选择</string>
+	<key>Send to a nearby device</key>
+	<string>发送到附近设备</string>
+	<key>Sends the title, artist, album and length to LRCLIB.</key>
+	<string>网易云歌曲优先向网易云查找歌词，未匹配时查询 LRCLIB。在线查询会发送歌名、艺人等曲目信息。</string>
+	<key>Sends this text, and what you type next in these languages, to MyMemory over the internet.</key>
+	<string>将这段文本以及随后用这些语言输入的文本通过互联网发送给 MyMemory。</string>
+	<key>Set Lyric Delay</key>
+	<string>设置歌词延迟</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Settings sections</key>
+	<string>设置分类</string>
+	<key>Settings › Music says why, with Try Again.</key>
+	<string>前往“设置”中的“音乐”查看原因，并点“重试”。</string>
+	<key>Settings…</key>
+	<string>设置…</string>
+	<key>Shelf</key>
+	<string>暂存架</string>
+	<key>Shelf, %d items</key>
+	<string>暂存架，%d 项</string>
+	<key>Shelf, 1 item</key>
+	<string>暂存架，1 项</string>
+	<key>Shifts every lyric in time. Negative shows lyrics earlier; positive, later.</key>
+	<string>调整所有歌词的显示时间。负值提前，正值延后。</string>
+	<key>Shortcuts</key>
+	<string>快捷键</string>
+	<key>Show</key>
+	<string>显示</string>
+	<key>Show %@</key>
+	<string>显示 %@</string>
+	<key>Show Lyrics</key>
+	<string>显示歌词</string>
+	<key>Show MacDynamicIsland</key>
+	<string>显示 Mac Dynamic Island</string>
+	<key>Show Screen Captures</key>
+	<string>显示截屏和录屏</string>
+	<key>Show Screenshots Folder</key>
+	<string>显示截屏文件夹</string>
+	<key>Show Translation</key>
+	<string>显示译文</string>
+	<key>Show in Finder</key>
+	<string>在访达中显示</string>
+	<key>Show next line early</key>
+	<string>提前显示下一行</string>
+	<key>Show on Lock Screen</key>
+	<string>在锁定屏幕上显示</string>
+	<key>Show the clipboard</key>
+	<string>显示剪贴板</string>
+	<key>Show the lyrics</key>
+	<string>显示歌词</string>
+	<key>Shuffle</key>
+	<string>随机播放</string>
+	<key>Sign in for Liked Songs</key>
+	<string>登录以使用喜欢的歌曲</string>
+	<key>Skips to the next track.</key>
+	<string>跳到下一首。</string>
+	<key>Software Update</key>
+	<string>软件更新</string>
+	<key>Solid</key>
+	<string>不透明</string>
+	<key>Something is playing that Music Only keeps off the island.</key>
+	<string>有媒体正在播放，“仅显示音乐”已将其隐藏。</string>
+	<key>Sound</key>
+	<string>声音</string>
+	<key>Sound Output</key>
+	<string>声音输出</string>
+	<key>Sound Settings…</key>
+	<string>声音设置…</string>
+	<key>Speak</key>
+	<string>朗读</string>
+	<key>Speak Button</key>
+	<string>朗读按钮</string>
+	<key>Spotify asks for Premium on MacDynamicIsland’s registration.</key>
+	<string>Spotify 要求此应用使用 Premium 账户。</string>
+	<key>Spotify doesn’t allow MacDynamicIsland to sign in this way.</key>
+	<string>Spotify 不允许 Mac Dynamic Island 以此方式登录。</string>
+	<key>Spotify doesn’t recognise MacDynamicIsland’s registration.</key>
+	<string>Spotify 未识别 Mac Dynamic Island 的应用注册信息。</string>
+	<key>Spotify ended MacDynamicIsland’s access. Connect again.</key>
+	<string>Spotify 已撤销 Mac Dynamic Island 的访问权限，请重新连接。</string>
+	<key>Spotify had a problem. Try again later.</key>
+	<string>Spotify 遇到问题，请稍后重试。</string>
+	<key>Spotify hasn’t admitted this account to MacDynamicIsland yet.</key>
+	<string>Spotify 尚未允许此账户使用 Mac Dynamic Island。</string>
+	<key>Spotify is busy right now. Try again in a minute.</key>
+	<string>Spotify 暂时繁忙，请一分钟后重试。</string>
+	<key>Spotify isn’t answering (HTTP %ld). Try again later.</key>
+	<string>Spotify 没有响应（HTTP %ld），请稍后重试。</string>
+	<key>Spotify refused the permissions MacDynamicIsland asked for.</key>
+	<string>Spotify 拒绝了 Mac Dynamic Island 请求的权限。</string>
+	<key>Spotify refused this account.</key>
+	<string>Spotify 拒绝了此账户。</string>
+	<key>Spotify said: %@</key>
+	<string>Spotify 返回：%@</string>
+	<key>Spotify said: %@ (HTTP %ld)</key>
+	<string>Spotify 返回：%@（HTTP %ld）</string>
+	<key>Spotify sign-in did not finish. Try connecting again.</key>
+	<string>Spotify 登录未完成，请重新连接。</string>
+	<key>Spotify sign-in was cancelled.</key>
+	<string>已取消登录 Spotify。</string>
+	<key>Spotify signed you in, but MacDynamicIsland could not save the account on this Mac.</key>
+	<string>已登录 Spotify，但 Mac Dynamic Island 无法在这台 Mac 上保存账户。</string>
+	<key>Spotify volume</key>
+	<string>Spotify 音量</string>
+	<key>Standard</key>
+	<string>标准</string>
+	<key>Start a song in Music or Spotify, or open one here.</key>
+	<string>在“音乐”或 Spotify 中播放一首歌，或在此打开曲目。</string>
+	<key>Stop Speaking</key>
+	<string>停止朗读</string>
+	<key>Stopwatch</key>
+	<string>秒表</string>
+	<key>Stopwatch paused, %@</key>
+	<string>秒表已暂停，%@</string>
+	<key>Stopwatch, %@</key>
+	<string>秒表，%@</string>
+	<key>Swap Languages</key>
+	<string>交换语言</string>
+	<key>Swipe sideways for the Shelf, Clipboard and Translate.</key>
+	<string>横向轻扫可切换到暂存架、剪贴板和翻译。</string>
+	<key>Swipe to Open and Close</key>
+	<string>轻扫以展开和收起</string>
+	<key>Sync</key>
+	<string>同步</string>
+	<key>Sync Here</key>
+	<string>从此行同步</string>
+	<key>Text</key>
+	<string>文本</string>
+	<key>Text to translate</key>
+	<string>待翻译文本</string>
+	<key>The Shelf holds %d, so the %d oldest left it. Their files are untouched.</key>
+	<string>暂存架最多容纳 %d 项，已移除最早的 %d 项。原文件仍保留。</string>
+	<key>The Shelf holds %d, so the oldest card left it. Its file is untouched.</key>
+	<string>暂存架最多容纳 %d 项，已移除最早的卡片。原文件仍保留。</string>
+	<key>The account was not imported. Try again, or connect it anew.</key>
+	<string>未导入账户。请重试，或重新连接账户。</string>
+	<key>The card waits as a slim banner under the clock; click it to open.</key>
+	<string>卡片会收起为时钟下方的窄横幅，点按即可展开。</string>
+	<key>The clipboard has no text.</key>
+	<string>剪贴板中没有文本。</string>
+	<key>The download didn't match MacDynamicIsland's signature, so it was deleted.</key>
+	<string>下载内容与 Mac Dynamic Island 签名不匹配，已删除。</string>
+	<key>The downloaded app isn't a valid MacDynamicIsland update.</key>
+	<string>下载的应用不是有效的 Mac Dynamic Island 更新。</string>
+	<key>The island shows</key>
+	<string>灵动岛显示内容</string>
+	<key>The island's one-line lyric turns to the next line a little before it is sung; Auto gives longer lines more time. Highlight timing does not change.</key>
+	<string>灵动岛的单行歌词会提前切换到下一行。选择“自动”会给较长的歌词更多时间。逐字高亮时间保持不变。</string>
+	<key>The limit is %@ characters.</key>
+	<string>最多可输入 %@ 个字符。</string>
+	<key>The on-device model is still downloading.</key>
+	<string>设备端模型仍在下载。</string>
+	<key>The sign-in expired before it finished. Try Connect again.</key>
+	<string>登录会话已过期，请重新连接。</string>
+	<key>The translation could not be completed.</key>
+	<string>未能完成翻译。</string>
+	<key>The update couldn't be installed.</key>
+	<string>更新安装失败。</string>
+	<key>There isn't enough space on the disk.</key>
+	<string>磁盘空间不足。</string>
+	<key>These lyrics are timed for a longer version of the song and may run late. Right-click the line being sung and choose Sync Here.</key>
+	<string>这些歌词对应较长的歌曲版本，可能会延后。请右键点按正在演唱的歌词，选择“从此行同步”。</string>
+	<key>These players always show, except Telegram, which shows songs but not videos. Any other app shows when it says it is playing audio.</key>
+	<string>始终显示这些播放器，其中 Telegram 仅显示歌曲。其他应用在报告正在播放音频时显示。</string>
+	<key>These players always show. Any other app shows when it says it is playing audio.</key>
+	<string>始终显示这些播放器。其他应用在报告正在播放音频时显示。</string>
+	<key>This LRC file is invalid.</key>
+	<string>此 LRC 歌词文件无效。</string>
+	<key>This Mac does not support Apple Intelligence.</key>
+	<string>这台 Mac 不支持 Apple 智能。</string>
+	<key>This Track</key>
+	<string>当前曲目</string>
+	<key>This file has no timed lyrics.</key>
+	<string>此文件没有带时间戳的歌词。</string>
+	<key>This text could not be translated.</key>
+	<string>无法翻译这段文本。</string>
+	<key>This text is too long to translate at once. Shorten it and try again.</key>
+	<string>文本过长，无法一次翻译。请缩短后重试。</string>
+	<key>This track has no title to look up.</key>
+	<string>这首曲目没有可供查询的标题。</string>
+	<key>This update can only be installed from its download page.</key>
+	<string>此更新只能从下载页面安装。</string>
+	<key>This version of macOS closed the Now Playing route. Only Music and Spotify can be seen.</key>
+	<string>此版本的 macOS 已关闭“正在播放”的读取通道，目前只能识别“音乐”和 Spotify。</string>
+	<key>Timer</key>
+	<string>计时器</string>
+	<key>Timer done</key>
+	<string>计时结束</string>
+	<key>Timer paused, %@ left</key>
+	<string>计时器已暂停，剩余 %@</string>
+	<key>Timer, %@ left</key>
+	<string>计时器，剩余 %@</string>
+	<key>Timestamp</key>
+	<string>时间戳</string>
+	<key>Tinted</key>
+	<string>着色</string>
+	<key>Title</key>
+	<string>标题</string>
+	<key>Today</key>
+	<string>今天</string>
+	<key>Today's free online translations are used up.</key>
+	<string>今天的免费在线翻译额度已用完。</string>
+	<key>Toggles playback of whatever MacDynamicIsland is showing.</key>
+	<string>播放或暂停 Mac Dynamic Island 当前显示的内容。</string>
+	<key>Translate</key>
+	<string>翻译</string>
+	<key>Translate Clipboard</key>
+	<string>翻译剪贴板</string>
+	<key>Translate From</key>
+	<string>源语言</string>
+	<key>Translate Lyrics</key>
+	<string>翻译歌词</string>
+	<key>Translate Online</key>
+	<string>在线翻译</string>
+	<key>Translate To</key>
+	<string>目标语言</string>
+	<key>Translate the clipboard</key>
+	<string>翻译剪贴板内容</string>
+	<key>Translated on this Mac</key>
+	<string>已在这台 Mac 上翻译</string>
+	<key>Translated on this Mac. Nothing is sent over the internet.</key>
+	<string>已在这台 Mac 上翻译。文本不会通过互联网发送。</string>
+	<key>Translated online by MyMemory</key>
+	<string>由 MyMemory 在线翻译</string>
+	<key>Translating…</key>
+	<string>正在翻译…</string>
+	<key>Translation</key>
+	<string>翻译</string>
+	<key>Translation Languages…</key>
+	<string>翻译语言…</string>
+	<key>Translation on this Mac needs macOS 26 or newer. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>本机翻译需要 macOS 26 或更高版本。打开“在线翻译”后，文本将发送给 MyMemory。</string>
+	<key>Translations stay on this Mac.</key>
+	<string>译文保存在这台 Mac 上。</string>
+	<key>Transparent</key>
+	<string>透明</string>
+	<key>Try Again</key>
+	<string>重试</string>
+	<key>Turn On</key>
+	<string>开启</string>
+	<key>Turn On Translate Online</key>
+	<string>开启在线翻译</string>
+	<key>Turn on Apple Intelligence to translate.</key>
+	<string>请开启 Apple 智能以使用翻译。</string>
+	<key>Type Shortcut</key>
+	<string>输入快捷键</string>
+	<key>Type or paste text</key>
+	<string>输入或粘贴文本</string>
+	<key>Unassigned timing corrections</key>
+	<string>尚未关联的时间调整</string>
+	<key>Unlock your Mac to open MacDynamicIsland.</key>
+	<string>请解锁 Mac 以打开 Mac Dynamic Island。</string>
+	<key>Unmute Microphone</key>
+	<string>取消麦克风静音</string>
+	<key>Unpin</key>
+	<string>取消置顶</string>
+	<key>Update Now</key>
+	<string>立即更新</string>
+	<key>Update available</key>
+	<string>有可用更新</string>
+	<key>Update available · %@</key>
+	<string>有可用更新 · %@</string>
+	<key>Updates come from a folder on this Mac.</key>
+	<string>从这台 Mac 上的文件夹获取更新。</string>
+	<key>Use Online</key>
+	<string>使用在线翻译</string>
+	<key>Verifying…</key>
+	<string>正在验证…</string>
+	<key>Version %@</key>
+	<string>版本 %@</string>
+	<key>Videos and films stay off the island.</key>
+	<string>灵动岛会隐藏视频和影片。</string>
+	<key>Volume</key>
+	<string>音量</string>
+	<key>Volume %@</key>
+	<string>音量 %@</string>
+	<key>Volume and Brightness</key>
+	<string>音量与亮度</string>
+	<key>Volume and Brightness replaces the Mac’s own pop-up and needs Accessibility permission.</key>
+	<string>“音量与亮度”会替换 Mac 的系统提示，需要辅助功能权限。</string>
+	<key>Welcome</key>
+	<string>欢迎</string>
+	<key>Word Karaoke</key>
+	<string>逐字高亮歌词</string>
+	<key>Yesterday</key>
+	<string>昨天</string>
+	<key>You can unplug the charger.</key>
+	<string>可以拔下充电器了。</string>
+	<key>macOS blocked MacDynamicIsland's Now Playing reader. Only Music and Spotify can be seen until it loads.</key>
+	<string>macOS 已阻止 Mac Dynamic Island 读取“正在播放”。恢复前只能识别“音乐”和 Spotify。</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy, so nothing new is kept.</key>
+	<string>macOS 不允许 Mac Dynamic Island 读取复制的内容，因此不会保存新记录。</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy.</key>
+	<string>macOS 不允许 Mac Dynamic Island 读取复制的内容。</string>
+	<key>macOS would not register %@. Choose another shortcut.</key>
+	<string>macOS 无法注册 %@，请选择其他快捷键。</string>
+	<key>↩ Copy</key>
+	<string>↩ 复制</string>
+</dict>
+</plist>

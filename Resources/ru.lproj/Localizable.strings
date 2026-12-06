@@ -1,0 +1,1088 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%+.2fs</key>
+	<string>%+.2f с</string>
+	<key>%.2f s earlier</key>
+	<string>на %.2f с раньше</string>
+	<key>%.2f s later</key>
+	<string>на %.2f с позже</string>
+	<key>%.2f seconds</key>
+	<string>%.2f секунды</string>
+	<key>%.2fs</key>
+	<string>%.2f с</string>
+	<key>%@ (Detected)</key>
+	<string>%@ (определён)</string>
+	<key>%@ (Online)</key>
+	<string>%@ (онлайн)</string>
+	<key>%@ connected</key>
+	<string>%@: подключено</string>
+	<key>%@ is not downloaded for translation on this Mac.</key>
+	<string>%@: язык не загружен для перевода на этом Mac.</string>
+	<key>%@ is translated online only. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>%@: перевод есть только онлайн. Если включить «Переводить онлайн», текст уйдёт в MyMemory.</string>
+	<key>%@ now belongs to “%@”. “%@” has no shortcut.</key>
+	<string>%@ теперь у действия «%@». У «%@» больше нет сочетания клавиш.</string>
+	<key>%@ of %@</key>
+	<string>%@ из %@</string>
+	<key>%@ · %@ · in %@</key>
+	<string>%@ · %@ · в %@</string>
+	<key>%@ · in %@</key>
+	<string>%@ · в %@</string>
+	<key>%@, %@ and %d more</key>
+	<string>%@, %@ и ещё %d</string>
+	<key>%@. Press again to confirm.</key>
+	<string>%@. Нажмите ещё раз, чтобы подтвердить.</string>
+	<key>%d W</key>
+	<string>%d Вт</string>
+	<key>%d files</key>
+	<string>Файлов: %d</string>
+	<key>%d hr</key>
+	<string>%d ч</string>
+	<key>%d items</key>
+	<string>Всего: %d</string>
+	<key>%d min</key>
+	<string>%d мин</string>
+	<key>%d points</key>
+	<string>пунктов: %d</string>
+	<key>%d pt</key>
+	<string>%d пт</string>
+	<key>%d%%</key>
+	<string>%d %%</string>
+	<key>0.3 s</key>
+	<string>0,3 с</string>
+	<key>0.5 s</key>
+	<string>0,5 с</string>
+	<key>1 item</key>
+	<string>Всего: 1</string>
+	<key>A file from the drag could not be received.</key>
+	<string>Не удалось получить файл из перетаскивания.</string>
+	<key>About</key>
+	<string>Об Mac Dynamic Island</string>
+	<key>About %@</key>
+	<string>О программе %@</string>
+	<key>Accessibility</key>
+	<string>Универсальный доступ</string>
+	<key>Acknowledgements…</key>
+	<string>Благодарности…</string>
+	<key>Add Lyric Line</key>
+	<string>Добавить строку текста</string>
+	<key>Add Lyrics Folder…</key>
+	<string>Добавить папку с текстами…</string>
+	<key>Add to Liked Songs</key>
+	<string>Добавить в любимые треки</string>
+	<key>Added to Shelf</key>
+	<string>Добавлено на полку</string>
+	<key>AirDrop</key>
+	<string>AirDrop</string>
+	<key>AirDrop cannot send these files.</key>
+	<string>AirDrop не может отправить эти файлы.</string>
+	<key>AirDrop is not available on this Mac.</key>
+	<string>AirDrop недоступен на этом Mac.</string>
+	<key>Album</key>
+	<string>Альбом</string>
+	<key>All</key>
+	<string>Все</string>
+	<key>All Tracks</key>
+	<string>Все треки</string>
+	<key>Allow MacDynamicIsland to control %@…</key>
+	<string>Разрешить Mac Dynamic Island управлять %@…</string>
+	<key>Allowed</key>
+	<string>Разрешено</string>
+	<key>Already on the Shelf</key>
+	<string>Уже на полке</string>
+	<key>Already switched on in the list? macOS may be holding a permission from an older copy of MacDynamicIsland. Select MacDynamicIsland, remove it with −, then switch Volume and Brightness off and on again.</key>
+	<string>Уже включено в списке? Возможно, macOS хранит разрешение от более старой копии Mac Dynamic Island. Выберите Mac Dynamic Island, удалите её кнопкой −, затем выключите и снова включите «Громкость и яркость».</string>
+	<key>Anything playing shows on the island, videos included.</key>
+	<string>На острове показывается всё, что играет, включая видео.</string>
+	<key>Apple Intelligence Settings…</key>
+	<string>Настройки Apple Intelligence…</string>
+	<key>Artist</key>
+	<string>Исполнитель</string>
+	<key>Asks GitHub once an hour for the latest version. It sends nothing about you.</key>
+	<string>Раз в час спрашивает у GitHub последнюю версию. О вас ничего не отправляется.</string>
+	<key>Asks LRCLIB for tracks no local file matches. It sends the title, artist, album and length — nothing about you.</key>
+	<string>Запрашивает LRCLIB для треков, которым не нашлось локального файла. Отправляются название, исполнитель, альбом и длительность — ничего о вас.</string>
+	<key>Asks for confirmation before acting.</key>
+	<string>Запрашивает подтверждение перед действием.</string>
+	<key>Asks macOS to leave MacDynamicIsland out of screenshots, recordings and screen sharing. Some sharing apps may still show it, so cover Clipboard and Translate before you share.</key>
+	<string>Просит macOS не показывать Mac Dynamic Island на снимках, записях и при демонстрации экрана. Некоторые приложения всё равно могут её показать, поэтому перед демонстрацией скройте буфер обмена и Перевод.</string>
+	<key>Auto</key>
+	<string>Авто</string>
+	<key>Automatic</key>
+	<string>Автоматически</string>
+	<key>Automatic tints the card with the cover and reads the wallpaper behind it. With Reduce Transparency it is Solid.</key>
+	<string>«Автоматически» окрашивает карточку в цвет обложки и учитывает обои за ней. При уменьшении прозрачности она сплошная.</string>
+	<key>Automation</key>
+	<string>Автоматизация</string>
+	<key>Back to Player</key>
+	<string>Назад к плееру</string>
+	<key>Back to the current line</key>
+	<string>Вернуться к текущей строке</string>
+	<key>Battery Low</key>
+	<string>Низкий заряд</string>
+	<key>Battery Low, %d percent</key>
+	<string>Низкий заряд, процентов: %d</string>
+	<key>Before macOS 26 this Mac cannot translate lyrics itself. Turn on Translate Online to translate them.</key>
+	<string>До macOS 26 этот Mac сам не переводит тексты песен. Включите «Переводить онлайн», чтобы перевести их.</string>
+	<key>Before macOS 26 this Mac translates nothing itself: everything is sent to MyMemory over the internet.</key>
+	<string>До macOS 26 этот Mac ничего не переводит сам: всё отправляется в MyMemory через интернет.</string>
+	<key>Brightness %@</key>
+	<string>Яркость: %@</string>
+	<key>Camera in use</key>
+	<string>Камера используется</string>
+	<key>Can't read the lyrics file for this song.</key>
+	<string>Не удаётся прочитать файл с текстом этой песни.</string>
+	<key>Cancel</key>
+	<string>Отмена</string>
+	<key>Cancel Timer</key>
+	<string>Отменить таймер</string>
+	<key>Cannot be stored on this Mac.</key>
+	<string>Не удаётся сохранить на этом Mac.</string>
+	<key>Card Size</key>
+	<string>Размер карточки</string>
+	<key>Card Style</key>
+	<string>Стиль карточки</string>
+	<key>Charged</key>
+	<string>Заряжено</string>
+	<key>Charger Connected</key>
+	<string>Подключение зарядки</string>
+	<key>Charging</key>
+	<string>Зарядка</string>
+	<key>Charging On Hold</key>
+	<string>Зарядка приостановлена</string>
+	<key>Charging over MagSafe, %d percent</key>
+	<string>Зарядка через MagSafe: %d %%</string>
+	<key>Charging over USB-C, %d percent</key>
+	<string>Зарядка через USB-C: %d %%</string>
+	<key>Charging, %d percent</key>
+	<string>Зарядка, %d %%</string>
+	<key>Check for Updates</key>
+	<string>Проверить обновления</string>
+	<key>Check for Updates Automatically</key>
+	<string>Проверять обновления автоматически</string>
+	<key>Check the spelling or try a new search.</key>
+	<string>Проверьте написание или попробуйте другой запрос.</string>
+	<key>Checking for updates…</key>
+	<string>Поиск обновлений…</string>
+	<key>Choose local lyrics…</key>
+	<string>Выберите локальный текст…</string>
+	<key>Clear</key>
+	<string>Очистить</string>
+	<key>Clear %d entries? Pinned items stay.</key>
+	<string>Очистить записи (%d)? Закреплённые останутся.</string>
+	<key>Clear 1 entry? Pinned items stay.</key>
+	<string>Очистить 1 запись? Закреплённые останутся.</string>
+	<key>Clear Bindings and Timing Corrections</key>
+	<string>Удалить привязки и поправки тайминга</string>
+	<key>Clear Everything…</key>
+	<string>Очистить всё…</string>
+	<key>Clear History</key>
+	<string>Очистить историю</string>
+	<key>Clear Imported Lyrics</key>
+	<string>Удалить импортированные тексты</string>
+	<key>Clear Screenshots Folder</key>
+	<string>Очистить папку скриншотов</string>
+	<key>Clear Screenshots Folder (%@)</key>
+	<string>Очистить папку скриншотов (%@)</string>
+	<key>Clear Search</key>
+	<string>Очистить поиск</string>
+	<key>Click the island to open what’s playing.</key>
+	<string>Нажмите на остров, чтобы открыть то, что играет.</string>
+	<key>Click the notch to open the panel. Open on Hover also opens it when the pointer rests there.</key>
+	<string>Нажмите на вырез, чтобы открыть панель. «Открывать при наведении» открывает её, когда указатель задерживается на нём.</string>
+	<key>Clipboard</key>
+	<string>Буфер обмена</string>
+	<key>Clipboard History</key>
+	<string>История буфера обмена</string>
+	<key>Clipboard history is off in Settings.</key>
+	<string>История буфера обмена выключена в Настройках.</string>
+	<key>Close Settings</key>
+	<string>Закрыть настройки</string>
+	<key>Closes the panel</key>
+	<string>Закрывает панель</string>
+	<key>Collapse</key>
+	<string>Свернуть</string>
+	<key>Collecting…</key>
+	<string>Сбор данных…</string>
+	<key>Compact</key>
+	<string>Компактный</string>
+	<key>Connect Spotify Account…</key>
+	<string>Подключить аккаунт Spotify…</string>
+	<key>Connect a charger soon, or turn on Low Power Mode.</key>
+	<string>Подключите зарядное устройство или включите режим энергосбережения.</string>
+	<key>Connect a charger soon.</key>
+	<string>Подключите зарядное устройство.</string>
+	<key>Connected</key>
+	<string>Подключено</string>
+	<key>Connections</key>
+	<string>Сервисы</string>
+	<key>Connect…</key>
+	<string>Подключить…</string>
+	<key>Controls and lyrics, no favorites</key>
+	<string>Управление и тексты, без избранного</string>
+	<key>Copied</key>
+	<string>Скопировано</string>
+	<key>Copied text and images will appear here.</key>
+	<string>Скопированные тексты и изображения появятся здесь.</string>
+	<key>Copied text is not kept. Copies are still checked for screenshots while Save Clipboard Screenshots is on.</key>
+	<string>Скопированный текст не сохраняется. Пока включено «Сохранять скриншоты из буфера», скопированное проверяется на скриншоты.</string>
+	<key>Copied. It lists versions, settings and MacDynamicIsland's own log, and nothing you played, copied or translated.</key>
+	<string>Скопировано. Там версии, настройки и журнал самой Mac Dynamic Island — и ничего из того, что вы слушали, копировали или переводили.</string>
+	<key>Copies are not read or kept. Turning it off emptied the list.</key>
+	<string>Скопированное не читается и не сохраняется. При выключении список очищен.</string>
+	<key>Copies of this kind appear here.</key>
+	<string>Здесь появятся копии этого типа.</string>
+	<key>Copy</key>
+	<string>Копировать</string>
+	<key>Copy All Lyrics</key>
+	<string>Скопировать весь текст</string>
+	<key>Copy Diagnostics</key>
+	<string>Скопировать диагностику</string>
+	<key>Copy Entry</key>
+	<string>Копировать запись</string>
+	<key>Copy Line</key>
+	<string>Скопировать строку</string>
+	<key>Copy Translation</key>
+	<string>Копировать перевод</string>
+	<key>Copy as Plain Text</key>
+	<string>Скопировать как простой текст</string>
+	<key>Could not reach GitHub. Try again later.</key>
+	<string>Не удалось связаться с GitHub. Попробуйте позже.</string>
+	<key>Couldn't read this file as text.</key>
+	<string>Не удалось прочитать этот файл как текст.</string>
+	<key>Couldn't read: %@</key>
+	<string>Не удалось прочитать: %@</string>
+	<key>Cover</key>
+	<string>Скрытие</string>
+	<key>Cover Clipboard Rows</key>
+	<string>Скрывать строки буфера обмена</string>
+	<key>Cover Translate Text</key>
+	<string>Скрывать текст в Переводе</string>
+	<key>Covered text shows as moving dots until you click it, and is covered again when the panel closes.</key>
+	<string>Скрытый текст выглядит как движущиеся точки, пока вы не щёлкнете по нему, и снова скрывается, когда панель закрывается.</string>
+	<key>Current Lyric</key>
+	<string>Текущая строка</string>
+	<key>Current Track</key>
+	<string>Текущий трек</string>
+	<key>Delete These Files</key>
+	<string>Удалить эти файлы</string>
+	<key>Deselect</key>
+	<string>Снять выбор</string>
+	<key>Detect Language</key>
+	<string>Определить язык</string>
+	<key>Disconnect</key>
+	<string>Отключить</string>
+	<key>Disconnect Spotify Account</key>
+	<string>Отключить аккаунт Spotify</string>
+	<key>Disk not connected</key>
+	<string>Диск не подключён</string>
+	<key>Dismiss %@</key>
+	<string>Скрыть %@</string>
+	<key>Display Brightness</key>
+	<string>Яркость дисплея</string>
+	<key>Done</key>
+	<string>Готово</string>
+	<key>Download MacDynamicIsland %@</key>
+	<string>Скачать Mac Dynamic Island %@</string>
+	<key>Downloaded</key>
+	<string>Загружено</string>
+	<key>Downloaded %@</key>
+	<string>Загружено: %@</string>
+	<key>Downloading %@</key>
+	<string>Загрузка %@</string>
+	<key>Downloading %@, %d percent</key>
+	<string>Загрузка %@, %d процентов</string>
+	<key>Downloading MacDynamicIsland %@…</key>
+	<string>Загрузка Mac Dynamic Island %@…</string>
+	<key>Downloads</key>
+	<string>Загрузки</string>
+	<key>Drag files to the notch to keep them.</key>
+	<string>Перетащите файлы к вырезу, чтобы сохранить их.</string>
+	<key>Drop files here to keep them handy.</key>
+	<string>Перетащите сюда файлы, чтобы они были под рукой.</string>
+	<key>Duration</key>
+	<string>Длительность</string>
+	<key>Earlier</key>
+	<string>Раньше</string>
+	<key>Edit Lyrics</key>
+	<string>Редактировать текст</string>
+	<key>Edit Lyrics for %@</key>
+	<string>Редактировать текст: %@</string>
+	<key>Edit Lyrics…</key>
+	<string>Изменить текст…</string>
+	<key>Edited %@</key>
+	<string>Изменено %@</string>
+	<key>Export LRC</key>
+	<string>Экспортировать LRC</string>
+	<key>Favorite</key>
+	<string>В избранное</string>
+	<key>Favorites, no sign-in</key>
+	<string>Избранное, без входа</string>
+	<key>Files</key>
+	<string>Файлы</string>
+	<key>Finding lyrics…</key>
+	<string>Ищем текст песни…</string>
+	<key>Following your Mac: %@</key>
+	<string>Как на вашем Mac: %@</string>
+	<key>From another Mac</key>
+	<string>С другого Mac</string>
+	<key>Full Battery</key>
+	<string>Аккумулятор заряжен</string>
+	<key>Full Battery. You can unplug the charger.</key>
+	<string>Аккумулятор заряжен. Зарядное устройство можно отключить.</string>
+	<key>Fully Charged</key>
+	<string>Полная зарядка</string>
+	<key>General</key>
+	<string>Общее</string>
+	<key>Get Current Lyric</key>
+	<string>Получить текущую строку</string>
+	<key>Get Current Track</key>
+	<string>Получить текущий трек</string>
+	<key>Get Started</key>
+	<string>Начать</string>
+	<key>GitHub did not answer properly. Try again later.</key>
+	<string>GitHub ответил с ошибкой. Попробуйте позже.</string>
+	<key>GitHub is limiting checks right now. Try again in an hour.</key>
+	<string>GitHub сейчас ограничивает проверки. Попробуйте через час.</string>
+	<key>Goes back to the previous track.</key>
+	<string>Возвращается к предыдущему треку.</string>
+	<key>Headphones Connecting</key>
+	<string>Подключение наушников</string>
+	<key>Hidden</key>
+	<string>Скрыто</string>
+	<key>Hide</key>
+	<string>Скрыть</string>
+	<key>Hide Lyrics</key>
+	<string>Скрыть текст</string>
+	<key>Hide Translation</key>
+	<string>Скрыть перевод</string>
+	<key>Hide from Screen Recording</key>
+	<string>Скрыть от записи экрана</string>
+	<key>History</key>
+	<string>История</string>
+	<key>History is kept in memory and empties when MacDynamicIsland quits. Keep Pinned Items saves only your pins, on this Mac.</key>
+	<string>История хранится в памяти и очищается при выходе из Mac Dynamic Island. «Хранить закреплённые» сохраняет только закреплённое и только на этом Mac.</string>
+	<key>History keeps your last 20 translations in memory. Speak reads a translation aloud with the system voice.</key>
+	<string>История хранит последние 20 переводов в памяти. «Произнести» читает перевод вслух системным голосом.</string>
+	<key>Hover Delay</key>
+	<string>Задержка открытия</string>
+	<key>Image</key>
+	<string>Изображение</string>
+	<key>Images</key>
+	<string>Изображения</string>
+	<key>Images are kept in memory, like the rest of the history.</key>
+	<string>Изображения хранятся в памяти, как и вся история.</string>
+	<key>Import Account from Keychain…</key>
+	<string>Импортировать аккаунт из связки ключей…</string>
+	<key>Import LRC File…</key>
+	<string>Импортировать файл LRC…</string>
+	<key>Import LRC…</key>
+	<string>Импортировать LRC…</string>
+	<key>In the player</key>
+	<string>В плеере</string>
+	<key>In use</key>
+	<string>Используется</string>
+	<key>Include Images</key>
+	<string>Сохранять изображения</string>
+	<key>Increase Contrast</key>
+	<string>Увеличение контраста</string>
+	<key>Insert Line After</key>
+	<string>Вставить строку ниже</string>
+	<key>Install</key>
+	<string>Установить</string>
+	<key>Installing…</key>
+	<string>Установка…</string>
+	<key>Instrumental</key>
+	<string>Проигрыш</string>
+	<key>Jumps the song to this line</key>
+	<string>Перематывает песню к этой строке</string>
+	<key>Just now</key>
+	<string>Только что</string>
+	<key>Keep History</key>
+	<string>Хранить историю</string>
+	<key>Keep Pinned Items</key>
+	<string>Хранить закреплённые</string>
+	<key>Keep on Shelf</key>
+	<string>Оставить на полке</string>
+	<key>Keyboard Brightness</key>
+	<string>Подсветка клавиатуры</string>
+	<key>Keyboard Brightness %@</key>
+	<string>Яркость клавиатуры: %@</string>
+	<key>Keyboard Shortcuts</key>
+	<string>Сочетания клавиш</string>
+	<key>Kind</key>
+	<string>Тип</string>
+	<key>LIVE</key>
+	<string>ЭФИР</string>
+	<key>Languages this Mac cannot translate itself, such as Uzbek, are sent to MyMemory over the internet.</key>
+	<string>Языки, которые этот Mac не переводит сам, например узбекский, отправляются в MyMemory через интернет.</string>
+	<key>Later</key>
+	<string>Позже</string>
+	<key>Launch at Login</key>
+	<string>Запускать при входе</string>
+	<key>Launch at Login failed: %@</key>
+	<string>Не удалось включить автозапуск: %@</string>
+	<key>Liked Songs</key>
+	<string>Любимые треки</string>
+	<key>Line %d has a time MacDynamicIsland can't use.</key>
+	<string>В строке %d время, которое Mac Dynamic Island не может использовать.</string>
+	<key>Line %d of this file has a time MacDynamicIsland can't read.</key>
+	<string>В строке %d этого файла время, которое Mac Dynamic Island не может прочитать.</string>
+	<key>Links</key>
+	<string>Ссылки</string>
+	<key>Local Lyrics</key>
+	<string>Локальный текст</string>
+	<key>Local Lyrics Library</key>
+	<string>Библиотека локальных текстов</string>
+	<key>Lock Screen</key>
+	<string>Блокировка</string>
+	<key>Look Up Lyrics Online</key>
+	<string>Искать текст онлайн</string>
+	<key>Looking for lyrics…</key>
+	<string>Ищем текст…</string>
+	<key>Low Battery Warning</key>
+	<string>Предупреждение о низком заряде</string>
+	<key>Lyric Band</key>
+	<string>Строка текста</string>
+	<key>Lyric Delay</key>
+	<string>Задержка текста</string>
+	<key>Lyric Timing</key>
+	<string>Тайминг текста</string>
+	<key>Lyrics</key>
+	<string>Текст песни</string>
+	<key>Lyrics Earlier</key>
+	<string>Текст раньше</string>
+	<key>Lyrics Later</key>
+	<string>Текст позже</string>
+	<key>Lyrics Metadata</key>
+	<string>Метаданные текста</string>
+	<key>Lyrics Settings…</key>
+	<string>Настройки текста…</string>
+	<key>Lyrics are off.</key>
+	<string>Текст песни выключен.</string>
+	<key>Lyrics imported</key>
+	<string>Текст импортирован</string>
+	<key>Lyrics stay on this Mac.</key>
+	<string>Тексты песен остаются на этом Mac.</string>
+	<key>MacDynamicIsland %@</key>
+	<string>Mac Dynamic Island %@</string>
+	<key>MacDynamicIsland %@ is ready</key>
+	<string>Mac Dynamic Island %@ готова к установке</string>
+	<key>MacDynamicIsland can't update itself from this location.</key>
+	<string>Mac Dynamic Island не может обновить себя из этого расположения.</string>
+	<key>MacDynamicIsland cannot read a player it is not allowed to control. Allow MacDynamicIsland under Privacy &amp; Security › Automation.</key>
+	<string>Mac Dynamic Island не может читать плеер, которым ей не разрешено управлять. Разрешите Mac Dynamic Island в разделе «Конфиденциальность и безопасность» › «Автоматизация».</string>
+	<key>MacDynamicIsland can’t see the volume keys yet. Until it can, the Mac shows its own pop-up.</key>
+	<string>Mac Dynamic Island пока не видит клавиши громкости. До тех пор Mac показывает своё окно.</string>
+	<key>MacDynamicIsland could not open your browser for Spotify sign-in.</key>
+	<string>Mac Dynamic Island не смогла открыть браузер для входа в Spotify.</string>
+	<key>MacDynamicIsland couldn't open the downloaded update.</key>
+	<string>Mac Dynamic Island не удалось открыть загруженное обновление.</string>
+	<key>MacDynamicIsland couldn't reach GitHub.</key>
+	<string>Mac Dynamic Island не удалось связаться с GitHub.</string>
+	<key>MacDynamicIsland couldn't replace itself in its folder.</key>
+	<string>Не удалось заменить Mac Dynamic Island в её папке.</string>
+	<key>MacDynamicIsland couldn’t reach Spotify.</key>
+	<string>Mac Dynamic Island не удалось связаться со Spotify.</string>
+	<key>MacDynamicIsland has been updated. Quit MacDynamicIsland and open it again to finish.</key>
+	<string>Mac Dynamic Island обновлена. Закройте Mac Dynamic Island и откройте её снова, чтобы завершить.</string>
+	<key>MacDynamicIsland has the permission but macOS isn’t passing it the volume and brightness keys yet. Switch Volume and Brightness off and on again; if that doesn’t help, restart the Mac.</key>
+	<string>У Mac Dynamic Island есть разрешение, но macOS пока не передаёт ей клавиши громкости и яркости. Выключите и снова включите «Громкость и яркость»; если не поможет, перезагрузите Mac.</string>
+	<key>MacDynamicIsland is running.</key>
+	<string>Mac Dynamic Island работает.</string>
+	<key>MacDynamicIsland is still starting up. Try again in a moment.</key>
+	<string>Mac Dynamic Island ещё запускается. Попробуйте через мгновение.</string>
+	<key>MacDynamicIsland is up to date</key>
+	<string>Установлена последняя версия Mac Dynamic Island</string>
+	<key>MacDynamicIsland restarts when it is done.</key>
+	<string>Когда всё будет готово, Mac Dynamic Island перезапустится.</string>
+	<key>MacDynamicIsland's Now Playing reader answered with nothing while a player was playing. Only Music and Spotify can be seen.</key>
+	<string>Модуль Mac Dynamic Island для чтения Now Playing ничего не сообщал, хотя плеер играл. Видны только Музыка и Spotify.</string>
+	<key>MacDynamicIsland's Now Playing reader could not start. Only Music and Spotify can be seen.</key>
+	<string>Модуль Mac Dynamic Island для чтения Now Playing не запустился. Видны только Музыка и Spotify.</string>
+	<key>MacDynamicIsland's Now Playing reader kept stopping. Only Music and Spotify can be seen.</key>
+	<string>Модуль Mac Dynamic Island для чтения Now Playing постоянно останавливался. Видны только Музыка и Spotify.</string>
+	<key>MagSafe</key>
+	<string>MagSafe</string>
+	<key>Microphone</key>
+	<string>Микрофон</string>
+	<key>Microphone Muted</key>
+	<string>Микрофон выключен</string>
+	<key>Microphone and Camera</key>
+	<string>Микрофон и камера</string>
+	<key>Microphone and camera in use</key>
+	<string>Микрофон и камера используются</string>
+	<key>Microphone in use</key>
+	<string>Микрофон используется</string>
+	<key>Microphone in use, muted</key>
+	<string>Микрофон используется, выключен</string>
+	<key>More Info…</key>
+	<string>Подробнее…</string>
+	<key>More Lyrics Options</key>
+	<string>Другие параметры текста</string>
+	<key>Move until the line lights with the voice.</key>
+	<string>Сдвигайте, пока строка не загорится вместе с голосом.</string>
+	<key>Moved %d files to the Trash.</key>
+	<string>Перемещено в Корзину файлов: %d.</string>
+	<key>Moved 1 file to the Trash.</key>
+	<string>Перемещён в Корзину 1 файл.</string>
+	<key>Music</key>
+	<string>Музыка</string>
+	<key>Music Only</key>
+	<string>Только музыка</string>
+	<key>Music volume</key>
+	<string>Громкость Музыки</string>
+	<key>Mute Microphone</key>
+	<string>Выключить микрофон</string>
+	<key>Muted</key>
+	<string>Звук выключен</string>
+	<key>Needs Show Lyrics</key>
+	<string>Нужен переключатель «Показывать текст песни»</string>
+	<key>Needs your approval in Login Items.</key>
+	<string>Нужно ваше разрешение в разделе «Объекты входа».</string>
+	<key>Negative shows lyrics earlier; positive, later.</key>
+	<string>Отрицательное значение показывает текст раньше, положительное — позже.</string>
+	<key>New Tracks</key>
+	<string>Новые треки</string>
+	<key>Next Track</key>
+	<string>Следующий трек</string>
+	<key>No Dock or menu-bar icon. Click the notch or press %@ to come back.</key>
+	<string>Значка в Dock и строке меню нет. Нажмите на вырез или %@, чтобы вернуться.</string>
+	<key>No Dock or menu-bar icon. Click the notch to come back.</key>
+	<string>Значка в Dock и строке меню нет. Нажмите на вырез, чтобы вернуться.</string>
+	<key>No Files</key>
+	<string>Нет файлов</string>
+	<key>No Images</key>
+	<string>Нет изображений</string>
+	<key>No Links</key>
+	<string>Нет ссылок</string>
+	<key>No Results for “%@”</key>
+	<string>Нет результатов для «%@»</string>
+	<key>No Text</key>
+	<string>Нет текста</string>
+	<key>No lyrics for live audio.</key>
+	<string>Для прямого эфира текста нет.</string>
+	<key>No lyrics for this song</key>
+	<string>Нет текста песни</string>
+	<key>No lyrics found for this song.</key>
+	<string>Текст этой песни не найден.</string>
+	<key>No lyrics on this Mac.</key>
+	<string>На этом Mac нет текста этой песни.</string>
+	<key>No output devices.</key>
+	<string>Нет устройств вывода.</string>
+	<key>No translations yet</key>
+	<string>Переводов пока нет</string>
+	<key>None</key>
+	<string>Нет</string>
+	<key>Not Charging</key>
+	<string>Не заряжается</string>
+	<key>Not allowed</key>
+	<string>Не разрешено</string>
+	<key>Not asked yet</key>
+	<string>Ещё не запрашивалось</string>
+	<key>Nothing but update checks leaves your Mac unasked.</key>
+	<string>Без спроса Mac покидают лишь проверки обновлений.</string>
+	<key>Nothing is playing.</key>
+	<string>Ничего не играет.</string>
+	<key>Now</key>
+	<string>Сейчас</string>
+	<key>Now Playing</key>
+	<string>Сейчас играет</string>
+	<key>Now Playing reader</key>
+	<string>Чтение «Сейчас играет»</string>
+	<key>Off</key>
+	<string>Выкл</string>
+	<key>On Hold</key>
+	<string>Пауза</string>
+	<key>On this Mac</key>
+	<string>На этом Mac</string>
+	<key>On time</key>
+	<string>Без сдвига</string>
+	<key>Online</key>
+	<string>Онлайн</string>
+	<key>Online translation is not reachable right now.</key>
+	<string>Онлайн-перевод сейчас недоступен.</string>
+	<key>Only Music and Spotify can be seen right now.</key>
+	<string>Сейчас видны только Музыка и Spotify.</string>
+	<key>Only the first %@ characters were kept.</key>
+	<string>Сохранены только первые %@ символов.</string>
+	<key>Only the first %@ characters were translated online.</key>
+	<string>Онлайн переведены только первые %@ символов.</string>
+	<key>Open</key>
+	<string>Открыть</string>
+	<key>Open %@</key>
+	<string>Открыть %@</string>
+	<key>Open Automation Settings…</key>
+	<string>Открыть настройки автоматизации…</string>
+	<key>Open Login Items…</key>
+	<string>Открыть «Объекты входа»…</string>
+	<key>Open Lyrics Folder</key>
+	<string>Открыть папку с текстами</string>
+	<key>Open Privacy &amp; Security…</key>
+	<string>Открыть «Универсальный доступ»…</string>
+	<key>Open Privacy Settings</key>
+	<string>Открыть настройки</string>
+	<key>Open Settings</key>
+	<string>Открыть настройки</string>
+	<key>Open With</key>
+	<string>Открыть в приложении</string>
+	<key>Open on Hover</key>
+	<string>Открывать при наведении</string>
+	<key>Open the panel</key>
+	<string>Открыть панель</string>
+	<key>Opens MacDynamicIsland's panel at the notch.</key>
+	<string>Открывает панель Mac Dynamic Island у выреза экрана.</string>
+	<key>Opens MacDynamicIsland's panel with the lyrics page for whatever is playing.</key>
+	<string>Открывает панель Mac Dynamic Island на странице текста того, что сейчас играет.</string>
+	<key>Opens the full lyrics</key>
+	<string>Открывает полный текст</string>
+	<key>Opens the panel</key>
+	<string>Открывает панель</string>
+	<key>Other Services</key>
+	<string>Другие сервисы</string>
+	<key>Output</key>
+	<string>Выход</string>
+	<key>Output Button</key>
+	<string>Кнопка выхода звука</string>
+	<key>Output Button puts the sound output menu in the player. Lyric Band is the sung line and the next one, under the title.</key>
+	<string>«Кнопка выхода звука» добавляет в плеер меню выбора выхода звука. «Строка текста» — исполняемая и следующая строки под названием.</string>
+	<key>Page %d of %d, %@</key>
+	<string>Страница %d из %d, %@</string>
+	<key>Pages</key>
+	<string>Страницы</string>
+	<key>Panel Width</key>
+	<string>Ширина панели</string>
+	<key>Paste</key>
+	<string>Вставить</string>
+	<key>Pause</key>
+	<string>Пауза</string>
+	<key>Pause Stopwatch</key>
+	<string>Приостановить секундомер</string>
+	<key>Pause Timer</key>
+	<string>Приостановить таймер</string>
+	<key>Paused</key>
+	<string>На паузе</string>
+	<key>Permission</key>
+	<string>Разрешение</string>
+	<key>Pin</key>
+	<string>Закрепить</string>
+	<key>Pinned</key>
+	<string>Закреплено</string>
+	<key>Play</key>
+	<string>Воспроизвести</string>
+	<key>Play or Pause</key>
+	<string>Воспроизвести или приостановить</string>
+	<key>Playback Position</key>
+	<string>Позиция воспроизведения</string>
+	<key>Players on This Mac</key>
+	<string>Плееры на этом Mac</string>
+	<key>Playing</key>
+	<string>Воспроизводится</string>
+	<key>Power adapter connected</key>
+	<string>Адаптер питания подключён</string>
+	<key>Power adapter connected, charged, %d percent</key>
+	<string>Адаптер питания подключён, заряжено: %d %%</string>
+	<key>Power adapter connected, charging on hold, %d percent</key>
+	<string>Адаптер питания подключён, зарядка приостановлена: %d %%</string>
+	<key>Power adapter connected, not charging, %d percent</key>
+	<string>Адаптер питания подключён, не заряжается: %d %%</string>
+	<key>Previous Track</key>
+	<string>Предыдущий трек</string>
+	<key>Privacy</key>
+	<string>Приватность</string>
+	<key>Quick Look</key>
+	<string>Быстрый просмотр</string>
+	<key>Quit %@</key>
+	<string>Завершить %@</string>
+	<key>Quit %@…</key>
+	<string>Завершить %@…</string>
+	<key>Quit App…</key>
+	<string>Завершить приложение…</string>
+	<key>Quit MacDynamicIsland</key>
+	<string>Выйти из Mac Dynamic Island</string>
+	<key>Quit MacDynamicIsland, then replace it in Applications with the new version.</key>
+	<string>Закройте Mac Dynamic Island и замените её в Программах новой версией.</string>
+	<key>Received %@ by AirDrop</key>
+	<string>Получено по AirDrop: %@</string>
+	<key>Recent</key>
+	<string>Недавние</string>
+	<key>Records a new shortcut. Press Delete to clear it, Escape to cancel.</key>
+	<string>Записывает новое сочетание. Delete — очистить, Escape — отменить.</string>
+	<key>Reduce Motion</key>
+	<string>Уменьшение движения</string>
+	<key>Reduce Transparency</key>
+	<string>Понижение прозрачности</string>
+	<key>Rehearsal: update from a local folder</key>
+	<string>Репетиция: обновление из локальной папки</string>
+	<key>Release to add to the Shelf</key>
+	<string>Отпустите, чтобы положить на полку</string>
+	<key>Remove</key>
+	<string>Убрать</string>
+	<key>Remove %@</key>
+	<string>Удалить %@</string>
+	<key>Remove 1 item? Its file is untouched.</key>
+	<string>Убрать 1 объект? Сам файл не затрагивается.</string>
+	<key>Remove All</key>
+	<string>Убрать все</string>
+	<key>Remove Entry</key>
+	<string>Удалить запись</string>
+	<key>Remove Local Binding</key>
+	<string>Удалить привязку локального текста</string>
+	<key>Remove Lyric Line</key>
+	<string>Удалить строку текста</string>
+	<key>Remove all %d items? Files are untouched.</key>
+	<string>Убрать все объекты (%d)? Сами файлы не затрагиваются.</string>
+	<key>Remove from Favorites</key>
+	<string>Убрать из избранного</string>
+	<key>Remove from Liked Songs</key>
+	<string>Убрать из любимых треков</string>
+	<key>Remove from Shelf</key>
+	<string>Убрать с полки</string>
+	<key>Repeat: %@</key>
+	<string>Повтор: %@</string>
+	<key>Report a Problem…</key>
+	<string>Сообщить о проблеме…</string>
+	<key>Rescan Local Lyrics</key>
+	<string>Пересканировать локальные тексты</string>
+	<key>Reset Lyric Delay</key>
+	<string>Сбросить задержку текста</string>
+	<key>Reset Lyric Timing</key>
+	<string>Сбросить смещение текста</string>
+	<key>Reset Stopwatch</key>
+	<string>Сбросить секундомер</string>
+	<key>Rest as Banner</key>
+	<string>Показывать полоской</string>
+	<key>Restarting MacDynamicIsland…</key>
+	<string>Перезапуск Mac Dynamic Island…</string>
+	<key>Restore Default Shortcuts</key>
+	<string>Вернуть стандартные сочетания</string>
+	<key>Resume</key>
+	<string>Продолжить</string>
+	<key>Resume Stopwatch</key>
+	<string>Продолжить секундомер</string>
+	<key>Resume Timer</key>
+	<string>Продолжить таймер</string>
+	<key>Returns the lyric line playing right now, if MacDynamicIsland has words for the track.</key>
+	<string>Возвращает строку, которая звучит сейчас, если у Mac Dynamic Island есть текст этого трека.</string>
+	<key>Returns the track and artist MacDynamicIsland is showing.</key>
+	<string>Возвращает трек и исполнителя, которых показывает Mac Dynamic Island.</string>
+	<key>Save Clipboard Screenshots</key>
+	<string>Сохранять скриншоты из буфера</string>
+	<key>Save Copy</key>
+	<string>Сохранить копию</string>
+	<key>Screenshots</key>
+	<string>Скриншоты</string>
+	<key>Search</key>
+	<string>Поиск</string>
+	<key>Search Again</key>
+	<string>Искать снова</string>
+	<key>Search Online</key>
+	<string>Искать в интернете</string>
+	<key>Seconds</key>
+	<string>Секунды</string>
+	<key>Select</key>
+	<string>Выбрать</string>
+	<key>Selected</key>
+	<string>Выбрано</string>
+	<key>Send to a nearby device</key>
+	<string>Отправить на устройство поблизости</string>
+	<key>Sends the title, artist, album and length to LRCLIB.</key>
+	<string>Отправляет в LRCLIB название, исполнителя, альбом и длительность.</string>
+	<key>Sends this text, and what you type next in these languages, to MyMemory over the internet.</key>
+	<string>Отправляет этот текст и то, что вы введёте дальше на этих языках, в MyMemory через интернет.</string>
+	<key>Set Lyric Delay</key>
+	<string>Задать задержку текста</string>
+	<key>Settings</key>
+	<string>Настройки</string>
+	<key>Settings sections</key>
+	<string>Разделы настроек</string>
+	<key>Settings › Music says why, with Try Again.</key>
+	<string>Почему и как повторить — в Настройках › Музыка.</string>
+	<key>Settings…</key>
+	<string>Настройки…</string>
+	<key>Shelf</key>
+	<string>Полка</string>
+	<key>Shelf, %d items</key>
+	<string>Полка, объектов: %d</string>
+	<key>Shelf, 1 item</key>
+	<string>Полка, 1 объект</string>
+	<key>Shifts every lyric in time. Negative shows lyrics earlier; positive, later.</key>
+	<string>Сдвигает весь текст во времени. Отрицательное значение показывает текст раньше, положительное — позже.</string>
+	<key>Shortcuts</key>
+	<string>Клавиши</string>
+	<key>Show</key>
+	<string>Показать</string>
+	<key>Show %@</key>
+	<string>Показать %@</string>
+	<key>Show Lyrics</key>
+	<string>Показывать текст песни</string>
+	<key>Show MacDynamicIsland</key>
+	<string>Показать Mac Dynamic Island</string>
+	<key>Show Screen Captures</key>
+	<string>Показывать снимки и записи экрана</string>
+	<key>Show Screenshots Folder</key>
+	<string>Показать папку скриншотов</string>
+	<key>Show Translation</key>
+	<string>Показать перевод</string>
+	<key>Show in Finder</key>
+	<string>Показать в Finder</string>
+	<key>Show next line early</key>
+	<string>Следующая строка заранее</string>
+	<key>Show on Lock Screen</key>
+	<string>Показывать на экране блокировки</string>
+	<key>Show the clipboard</key>
+	<string>Показать буфер обмена</string>
+	<key>Show the lyrics</key>
+	<string>Показать текст песни</string>
+	<key>Shuffle</key>
+	<string>Перемешать</string>
+	<key>Sign in for Liked Songs</key>
+	<string>Войдите для «Любимых треков»</string>
+	<key>Skips to the next track.</key>
+	<string>Переходит к следующему треку.</string>
+	<key>Software Update</key>
+	<string>Обновление ПО</string>
+	<key>Solid</key>
+	<string>Сплошное</string>
+	<key>Something is playing that Music Only keeps off the island.</key>
+	<string>Играет то, что «Только музыка» не показывает на острове.</string>
+	<key>Sound</key>
+	<string>Звук</string>
+	<key>Sound Output</key>
+	<string>Выход звука</string>
+	<key>Sound Settings…</key>
+	<string>Настройки звука…</string>
+	<key>Speak</key>
+	<string>Произнести</string>
+	<key>Speak Button</key>
+	<string>Кнопка «Произнести»</string>
+	<key>Spotify asks for Premium on MacDynamicIsland’s registration.</key>
+	<string>Spotify требует Premium для регистрации Mac Dynamic Island.</string>
+	<key>Spotify doesn’t allow MacDynamicIsland to sign in this way.</key>
+	<string>Spotify не разрешает Mac Dynamic Island входить таким способом.</string>
+	<key>Spotify doesn’t recognise MacDynamicIsland’s registration.</key>
+	<string>Spotify не узнаёт регистрацию Mac Dynamic Island.</string>
+	<key>Spotify ended MacDynamicIsland’s access. Connect again.</key>
+	<string>Spotify отозвал доступ Mac Dynamic Island. Подключитесь снова.</string>
+	<key>Spotify had a problem. Try again later.</key>
+	<string>У Spotify сбой. Попробуйте позже.</string>
+	<key>Spotify hasn’t admitted this account to MacDynamicIsland yet.</key>
+	<string>Spotify пока не допустил этот аккаунт к Mac Dynamic Island.</string>
+	<key>Spotify is busy right now. Try again in a minute.</key>
+	<string>Spotify сейчас занят. Попробуйте через минуту.</string>
+	<key>Spotify isn’t answering (HTTP %ld). Try again later.</key>
+	<string>Spotify не отвечает (HTTP %ld). Попробуйте позже.</string>
+	<key>Spotify refused the permissions MacDynamicIsland asked for.</key>
+	<string>Spotify отклонил разрешения, которые запросила Mac Dynamic Island.</string>
+	<key>Spotify refused this account.</key>
+	<string>Spotify отказал этому аккаунту.</string>
+	<key>Spotify said: %@</key>
+	<string>Ответ Spotify: %@</string>
+	<key>Spotify said: %@ (HTTP %ld)</key>
+	<string>Ответ Spotify: %@ (HTTP %ld)</string>
+	<key>Spotify sign-in did not finish. Try connecting again.</key>
+	<string>Вход в Spotify не завершился. Попробуйте подключиться ещё раз.</string>
+	<key>Spotify sign-in was cancelled.</key>
+	<string>Вход в Spotify отменён.</string>
+	<key>Spotify signed you in, but MacDynamicIsland could not save the account on this Mac.</key>
+	<string>Вход в Spotify выполнен, но Mac Dynamic Island не смогла сохранить учётную запись на этом Mac.</string>
+	<key>Spotify volume</key>
+	<string>Громкость Spotify</string>
+	<key>Standard</key>
+	<string>Стандартный</string>
+	<key>Start a song in Music or Spotify, or open one here.</key>
+	<string>Включите песню в Музыке или Spotify либо откройте одно из приложений здесь.</string>
+	<key>Stop Speaking</key>
+	<string>Остановить</string>
+	<key>Stopwatch</key>
+	<string>Секундомер</string>
+	<key>Stopwatch paused, %@</key>
+	<string>Секундомер на паузе, %@</string>
+	<key>Stopwatch, %@</key>
+	<string>Секундомер, %@</string>
+	<key>Swap Languages</key>
+	<string>Поменять языки местами</string>
+	<key>Swipe sideways for the Shelf, Clipboard and Translate.</key>
+	<string>Смахните в сторону, чтобы открыть полку, буфер обмена и перевод.</string>
+	<key>Swipe to Open and Close</key>
+	<string>Открывать и закрывать смахиванием</string>
+	<key>Sync</key>
+	<string>К строке</string>
+	<key>Sync Here</key>
+	<string>Синхронизировать здесь</string>
+	<key>Text</key>
+	<string>Текст</string>
+	<key>Text to translate</key>
+	<string>Текст для перевода</string>
+	<key>The Shelf holds %d, so the %d oldest left it. Their files are untouched.</key>
+	<string>На полке помещается %d, поэтому самые старые убраны: %d. Сами файлы не тронуты.</string>
+	<key>The Shelf holds %d, so the oldest card left it. Its file is untouched.</key>
+	<string>На полке помещается %d, поэтому самая старая карточка убрана. Сам файл не тронут.</string>
+	<key>The account was not imported. Try again, or connect it anew.</key>
+	<string>Учётная запись не перенесена. Повторите попытку или подключите её заново.</string>
+	<key>The card waits as a slim banner under the clock; click it to open.</key>
+	<string>Карточка ждёт тонкой полоской под часами; нажмите, чтобы открыть.</string>
+	<key>The clipboard has no text.</key>
+	<string>В буфере обмена нет текста.</string>
+	<key>The download didn't match MacDynamicIsland's signature, so it was deleted.</key>
+	<string>Загруженный файл не совпал с подписью Mac Dynamic Island, поэтому он удалён.</string>
+	<key>The downloaded app isn't a valid MacDynamicIsland update.</key>
+	<string>Загруженное приложение — не подлинное обновление Mac Dynamic Island.</string>
+	<key>The island shows</key>
+	<string>Остров показывает</string>
+	<key>The island's one-line lyric turns to the next line a little before it is sung; Auto gives longer lines more time. Highlight timing does not change.</key>
+	<string>Однострочный текст на острове переключается на следующую строку чуть раньше, чем её запоют; в режиме «Авто» длинным строкам даётся больше времени. Подсветка слов не меняется.</string>
+	<key>The limit is %@ characters.</key>
+	<string>Больше %@ символов не поместится.</string>
+	<key>The on-device model is still downloading.</key>
+	<string>Локальная модель ещё загружается.</string>
+	<key>The sign-in expired before it finished. Try Connect again.</key>
+	<string>Вход истёк, не успев завершиться. Нажмите «Подключить» ещё раз.</string>
+	<key>The translation could not be completed.</key>
+	<string>Не удалось выполнить перевод.</string>
+	<key>The update couldn't be installed.</key>
+	<string>Не удалось установить обновление.</string>
+	<key>There isn't enough space on the disk.</key>
+	<string>На диске недостаточно места.</string>
+	<key>These lyrics are timed for a longer version of the song and may run late. Right-click the line being sung and choose Sync Here.</key>
+	<string>Текст рассчитан на более длинную версию песни и может отставать. Нажмите правой кнопкой на строке, которая сейчас поётся, и выберите «Синхронизировать здесь».</string>
+	<key>These players always show, except Telegram, which shows songs but not videos. Any other app shows when it says it is playing audio.</key>
+	<string>Эти плееры показываются всегда, кроме Telegram: он показывает песни, но не видео. Любое другое приложение показывается, когда сообщает, что воспроизводит звук.</string>
+	<key>These players always show. Any other app shows when it says it is playing audio.</key>
+	<string>Эти плееры показываются всегда. Любое другое приложение показывается, когда сообщает, что воспроизводит звук.</string>
+	<key>This LRC file is invalid.</key>
+	<string>Этот LRC-файл недействителен.</string>
+	<key>This Mac does not support Apple Intelligence.</key>
+	<string>Этот Mac не поддерживает Apple Intelligence.</string>
+	<key>This Track</key>
+	<string>Этот трек</string>
+	<key>This file has no timed lyrics.</key>
+	<string>В этом файле нет текста со временем.</string>
+	<key>This text could not be translated.</key>
+	<string>Этот текст не удалось перевести.</string>
+	<key>This text is too long to translate at once. Shorten it and try again.</key>
+	<string>Этот текст слишком длинный для перевода за раз. Сократите его и попробуйте снова.</string>
+	<key>This track has no title to look up.</key>
+	<string>У этого трека нет названия для поиска.</string>
+	<key>This update can only be installed from its download page.</key>
+	<string>Это обновление можно установить только со страницы загрузки.</string>
+	<key>This version of macOS closed the Now Playing route. Only Music and Spotify can be seen.</key>
+	<string>Эта версия macOS закрыла доступ к Now Playing. Видны только Музыка и Spotify.</string>
+	<key>Timer</key>
+	<string>Таймер</string>
+	<key>Timer done</key>
+	<string>Таймер завершён</string>
+	<key>Timer paused, %@ left</key>
+	<string>Таймер на паузе, осталось %@</string>
+	<key>Timer, %@ left</key>
+	<string>Таймер, осталось %@</string>
+	<key>Timestamp</key>
+	<string>Метка времени</string>
+	<key>Tinted</key>
+	<string>Тонированное</string>
+	<key>Title</key>
+	<string>Название</string>
+	<key>Today</key>
+	<string>Сегодня</string>
+	<key>Today's free online translations are used up.</key>
+	<string>Бесплатный онлайн-перевод на сегодня исчерпан.</string>
+	<key>Toggles playback of whatever MacDynamicIsland is showing.</key>
+	<string>Запускает или ставит на паузу то, что показывает Mac Dynamic Island.</string>
+	<key>Translate</key>
+	<string>Перевод</string>
+	<key>Translate Clipboard</key>
+	<string>Перевести буфер обмена</string>
+	<key>Translate From</key>
+	<string>Исходный язык</string>
+	<key>Translate Lyrics</key>
+	<string>Переводить текст</string>
+	<key>Translate Online</key>
+	<string>Переводить онлайн</string>
+	<key>Translate To</key>
+	<string>Переводить на</string>
+	<key>Translate the clipboard</key>
+	<string>Перевести из буфера обмена</string>
+	<key>Translated on this Mac</key>
+	<string>Переведено на этом Mac</string>
+	<key>Translated on this Mac. Nothing is sent over the internet.</key>
+	<string>Перевод выполняется на этом Mac. В интернет ничего не отправляется.</string>
+	<key>Translated online by MyMemory</key>
+	<string>Переведено онлайн через MyMemory</string>
+	<key>Translating…</key>
+	<string>Перевод…</string>
+	<key>Translation</key>
+	<string>Перевод</string>
+	<key>Translation Languages…</key>
+	<string>Языки перевода…</string>
+	<key>Translation on this Mac needs macOS 26 or newer. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>На этом Mac для перевода нужна macOS 26 или новее. Если включить «Переводить онлайн», текст уйдёт в MyMemory.</string>
+	<key>Translations stay on this Mac.</key>
+	<string>Переводы остаются на этом Mac.</string>
+	<key>Transparent</key>
+	<string>Прозрачное</string>
+	<key>Try Again</key>
+	<string>Повторить попытку</string>
+	<key>Turn On</key>
+	<string>Включить</string>
+	<key>Turn On Translate Online</key>
+	<string>Включить «Переводить онлайн»</string>
+	<key>Turn on Apple Intelligence to translate.</key>
+	<string>Включите Apple Intelligence для перевода.</string>
+	<key>Type Shortcut</key>
+	<string>Нажмите сочетание</string>
+	<key>Type or paste text</key>
+	<string>Введите или вставьте текст</string>
+	<key>Unassigned timing corrections</key>
+	<string>Неназначенные поправки тайминга</string>
+	<key>Unlock your Mac to open MacDynamicIsland.</key>
+	<string>Разблокируйте Mac, чтобы открыть Mac Dynamic Island.</string>
+	<key>Unmute Microphone</key>
+	<string>Включить микрофон</string>
+	<key>Unpin</key>
+	<string>Открепить</string>
+	<key>Update Now</key>
+	<string>Обновить сейчас</string>
+	<key>Update available</key>
+	<string>Доступно обновление</string>
+	<key>Update available · %@</key>
+	<string>Доступно обновление · %@</string>
+	<key>Updates come from a folder on this Mac.</key>
+	<string>Обновления берутся из папки на этом Mac.</string>
+	<key>Use Online</key>
+	<string>Перевести онлайн</string>
+	<key>Verifying…</key>
+	<string>Проверка…</string>
+	<key>Version %@</key>
+	<string>Версия %@</string>
+	<key>Videos and films stay off the island.</key>
+	<string>Видео и фильмы на острове не показываются.</string>
+	<key>Volume</key>
+	<string>Громкость</string>
+	<key>Volume %@</key>
+	<string>Громкость: %@</string>
+	<key>Volume and Brightness</key>
+	<string>Громкость и яркость</string>
+	<key>Volume and Brightness replaces the Mac’s own pop-up and needs Accessibility permission.</key>
+	<string>«Громкость и яркость» заменяет системное окно Mac и требует разрешения универсального доступа.</string>
+	<key>Welcome</key>
+	<string>Добро пожаловать</string>
+	<key>Word Karaoke</key>
+	<string>Караоке по словам</string>
+	<key>Yesterday</key>
+	<string>Вчера</string>
+	<key>You can unplug the charger.</key>
+	<string>Зарядное устройство можно отключить.</string>
+	<key>macOS blocked MacDynamicIsland's Now Playing reader. Only Music and Spotify can be seen until it loads.</key>
+	<string>macOS заблокировала модуль Mac Dynamic Island для чтения Now Playing. Пока он не загрузится, видны только Музыка и Spotify.</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy, so nothing new is kept.</key>
+	<string>macOS не разрешает Mac Dynamic Island читать скопированное — новое не сохраняется.</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy.</key>
+	<string>macOS не разрешает Mac Dynamic Island читать скопированное.</string>
+	<key>macOS would not register %@. Choose another shortcut.</key>
+	<string>macOS не зарегистрировала %@. Выберите другое сочетание.</string>
+	<key>↩ Copy</key>
+	<string>↩ Скопировать</string>
+</dict>
+</plist>

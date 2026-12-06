@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Mac Dynamic Island asks Music and Spotify for shuffle, repeat and the exact position of the song, sets their volume from the lyrics stage, and controls them when Now Playing is unavailable.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Mac Dynamic Island reads NetEase Music’s output levels to animate the music bars. Audio is not stored.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Mac Dynamic Island shows new screenshots and recordings saved to the Desktop and files you put on the Shelf from there, and reads lyrics folders you add there.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Mac Dynamic Island shows files you put on the Shelf from Documents, and reads lyrics folders you add there.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Mac Dynamic Island shows files you put on the Shelf from Downloads, and reads lyrics folders you add there.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Mac Dynamic Island shows files you put on the Shelf from a network volume, and reads lyrics folders you add there.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Mac Dynamic Island shows files you put on the Shelf from an external disk, and reads lyrics folders you add there.</string>
+</dict>
+</plist>

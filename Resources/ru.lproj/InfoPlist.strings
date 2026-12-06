@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Mac Dynamic Island узнаёт у Музыки и Spotify режим перемешивания, повтора и точную позицию песни, меняет их громкость со сцены текстов и управляет ими, когда Now Playing недоступен.</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Mac Dynamic Island показывает новые снимки и записи экрана с Рабочего стола и файлы, которые вы положили оттуда на Полку, а также читает добавленные туда папки с текстами песен.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Mac Dynamic Island показывает файлы, которые вы положили на Полку из Документов, и читает добавленные туда папки с текстами песен.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Mac Dynamic Island показывает файлы, которые вы положили на Полку из Загрузок, и читает добавленные туда папки с текстами песен.</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Mac Dynamic Island показывает файлы, которые вы положили на Полку с сетевого тома, и читает добавленные туда папки с текстами песен.</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Mac Dynamic Island показывает файлы, которые вы положили на Полку с внешнего диска, и читает добавленные туда папки с текстами песен.</string>
+</dict>
+</plist>

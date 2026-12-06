@@ -1,0 +1,1088 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%+.2fs</key>
+	<string>%+.2fs</string>
+	<key>%.2f s earlier</key>
+	<string>%.2f s earlier</string>
+	<key>%.2f s later</key>
+	<string>%.2f s later</string>
+	<key>%.2f seconds</key>
+	<string>%.2f seconds</string>
+	<key>%.2fs</key>
+	<string>%.2fs</string>
+	<key>%@ (Detected)</key>
+	<string>%@ (Detected)</string>
+	<key>%@ (Online)</key>
+	<string>%@ (Online)</string>
+	<key>%@ connected</key>
+	<string>%@ connected</string>
+	<key>%@ is not downloaded for translation on this Mac.</key>
+	<string>%@ is not downloaded for translation on this Mac.</string>
+	<key>%@ is translated online only. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>%@ is translated online only. Turning on Translate Online sends this text to MyMemory.</string>
+	<key>%@ now belongs to “%@”. “%@” has no shortcut.</key>
+	<string>%@ now belongs to “%@”. “%@” has no shortcut.</string>
+	<key>%@ of %@</key>
+	<string>%@ of %@</string>
+	<key>%@ · %@ · in %@</key>
+	<string>%@ · %@ · in %@</string>
+	<key>%@ · in %@</key>
+	<string>%@ · in %@</string>
+	<key>%@, %@ and %d more</key>
+	<string>%@, %@ and %d more</string>
+	<key>%@. Press again to confirm.</key>
+	<string>%@. Press again to confirm.</string>
+	<key>%d W</key>
+	<string>%d W</string>
+	<key>%d files</key>
+	<string>%d files</string>
+	<key>%d hr</key>
+	<string>%d hr</string>
+	<key>%d items</key>
+	<string>%d items</string>
+	<key>%d min</key>
+	<string>%d min</string>
+	<key>%d points</key>
+	<string>%d points</string>
+	<key>%d pt</key>
+	<string>%d pt</string>
+	<key>%d%%</key>
+	<string>%d%%</string>
+	<key>0.3 s</key>
+	<string>0.3 s</string>
+	<key>0.5 s</key>
+	<string>0.5 s</string>
+	<key>1 item</key>
+	<string>1 item</string>
+	<key>A file from the drag could not be received.</key>
+	<string>A file from the drag could not be received.</string>
+	<key>About</key>
+	<string>About</string>
+	<key>About %@</key>
+	<string>About %@</string>
+	<key>Accessibility</key>
+	<string>Accessibility</string>
+	<key>Acknowledgements…</key>
+	<string>Acknowledgements…</string>
+	<key>Add Lyric Line</key>
+	<string>Add Lyric Line</string>
+	<key>Add Lyrics Folder…</key>
+	<string>Add Lyrics Folder…</string>
+	<key>Add to Liked Songs</key>
+	<string>Add to Liked Songs</string>
+	<key>Added to Shelf</key>
+	<string>Added to Shelf</string>
+	<key>AirDrop</key>
+	<string>AirDrop</string>
+	<key>AirDrop cannot send these files.</key>
+	<string>AirDrop cannot send these files.</string>
+	<key>AirDrop is not available on this Mac.</key>
+	<string>AirDrop is not available on this Mac.</string>
+	<key>Album</key>
+	<string>Album</string>
+	<key>All</key>
+	<string>All</string>
+	<key>All Tracks</key>
+	<string>All Tracks</string>
+	<key>Allow MacDynamicIsland to control %@…</key>
+	<string>Allow Mac Dynamic Island to control %@…</string>
+	<key>Allowed</key>
+	<string>Allowed</string>
+	<key>Already on the Shelf</key>
+	<string>Already on the Shelf</string>
+	<key>Already switched on in the list? macOS may be holding a permission from an older copy of MacDynamicIsland. Select MacDynamicIsland, remove it with −, then switch Volume and Brightness off and on again.</key>
+	<string>Already switched on in the list? macOS may be holding a permission from an older copy of Mac Dynamic Island. Select Mac Dynamic Island, remove it with −, then switch Volume and Brightness off and on again.</string>
+	<key>Anything playing shows on the island, videos included.</key>
+	<string>Anything playing shows on the island, videos included.</string>
+	<key>Apple Intelligence Settings…</key>
+	<string>Apple Intelligence Settings…</string>
+	<key>Artist</key>
+	<string>Artist</string>
+	<key>Asks GitHub once an hour for the latest version. It sends nothing about you.</key>
+	<string>Asks GitHub once an hour for the latest version. It sends nothing about you.</string>
+	<key>Asks LRCLIB for tracks no local file matches. It sends the title, artist, album and length — nothing about you.</key>
+	<string>Asks LRCLIB for tracks no local file matches. It sends the title, artist, album and length — nothing about you.</string>
+	<key>Asks for confirmation before acting.</key>
+	<string>Asks for confirmation before acting.</string>
+	<key>Asks macOS to leave MacDynamicIsland out of screenshots, recordings and screen sharing. Some sharing apps may still show it, so cover Clipboard and Translate before you share.</key>
+	<string>Asks macOS to leave Mac Dynamic Island out of screenshots, recordings and screen sharing. Some sharing apps may still show it, so cover Clipboard and Translate before you share.</string>
+	<key>Auto</key>
+	<string>Auto</string>
+	<key>Automatic</key>
+	<string>Automatic</string>
+	<key>Automatic tints the card with the cover and reads the wallpaper behind it. With Reduce Transparency it is Solid.</key>
+	<string>Automatic tints the card with the cover and reads the wallpaper behind it. With Reduce Transparency it is Solid.</string>
+	<key>Automation</key>
+	<string>Automation</string>
+	<key>Back to Player</key>
+	<string>Back to Player</string>
+	<key>Back to the current line</key>
+	<string>Back to the current line</string>
+	<key>Battery Low</key>
+	<string>Battery Low</string>
+	<key>Battery Low, %d percent</key>
+	<string>Battery Low, %d percent</string>
+	<key>Before macOS 26 this Mac cannot translate lyrics itself. Turn on Translate Online to translate them.</key>
+	<string>Before macOS 26 this Mac cannot translate lyrics itself. Turn on Translate Online to translate them.</string>
+	<key>Before macOS 26 this Mac translates nothing itself: everything is sent to MyMemory over the internet.</key>
+	<string>Before macOS 26 this Mac translates nothing itself: everything is sent to MyMemory over the internet.</string>
+	<key>Brightness %@</key>
+	<string>Brightness %@</string>
+	<key>Camera in use</key>
+	<string>Camera in use</string>
+	<key>Can't read the lyrics file for this song.</key>
+	<string>Can't read the lyrics file for this song.</string>
+	<key>Cancel</key>
+	<string>Cancel</string>
+	<key>Cancel Timer</key>
+	<string>Cancel Timer</string>
+	<key>Cannot be stored on this Mac.</key>
+	<string>Cannot be stored on this Mac.</string>
+	<key>Card Size</key>
+	<string>Card Size</string>
+	<key>Card Style</key>
+	<string>Card Style</string>
+	<key>Charged</key>
+	<string>Charged</string>
+	<key>Charger Connected</key>
+	<string>Charger Connected</string>
+	<key>Charging</key>
+	<string>Charging</string>
+	<key>Charging On Hold</key>
+	<string>Charging On Hold</string>
+	<key>Charging over MagSafe, %d percent</key>
+	<string>Charging over MagSafe, %d percent</string>
+	<key>Charging over USB-C, %d percent</key>
+	<string>Charging over USB-C, %d percent</string>
+	<key>Charging, %d percent</key>
+	<string>Charging, %d percent</string>
+	<key>Check for Updates</key>
+	<string>Check for Updates</string>
+	<key>Check for Updates Automatically</key>
+	<string>Check for Updates Automatically</string>
+	<key>Check the spelling or try a new search.</key>
+	<string>Check the spelling or try a new search.</string>
+	<key>Checking for updates…</key>
+	<string>Checking for updates…</string>
+	<key>Choose local lyrics…</key>
+	<string>Choose local lyrics…</string>
+	<key>Clear</key>
+	<string>Clear</string>
+	<key>Clear %d entries? Pinned items stay.</key>
+	<string>Clear %d entries? Pinned items stay.</string>
+	<key>Clear 1 entry? Pinned items stay.</key>
+	<string>Clear 1 entry? Pinned items stay.</string>
+	<key>Clear Bindings and Timing Corrections</key>
+	<string>Clear Bindings and Timing Corrections</string>
+	<key>Clear Everything…</key>
+	<string>Clear Everything…</string>
+	<key>Clear History</key>
+	<string>Clear History</string>
+	<key>Clear Imported Lyrics</key>
+	<string>Clear Imported Lyrics</string>
+	<key>Clear Screenshots Folder</key>
+	<string>Clear Screenshots Folder</string>
+	<key>Clear Screenshots Folder (%@)</key>
+	<string>Clear Screenshots Folder (%@)</string>
+	<key>Clear Search</key>
+	<string>Clear Search</string>
+	<key>Click the island to open what’s playing.</key>
+	<string>Click the island to open what’s playing.</string>
+	<key>Click the notch to open the panel. Open on Hover also opens it when the pointer rests there.</key>
+	<string>Click the notch to open the panel. Open on Hover also opens it when the pointer rests there.</string>
+	<key>Clipboard</key>
+	<string>Clipboard</string>
+	<key>Clipboard History</key>
+	<string>Clipboard History</string>
+	<key>Clipboard history is off in Settings.</key>
+	<string>Clipboard history is off in Settings.</string>
+	<key>Close Settings</key>
+	<string>Close Settings</string>
+	<key>Closes the panel</key>
+	<string>Closes the panel</string>
+	<key>Collapse</key>
+	<string>Collapse</string>
+	<key>Collecting…</key>
+	<string>Collecting…</string>
+	<key>Compact</key>
+	<string>Compact</string>
+	<key>Connect Spotify Account…</key>
+	<string>Connect Spotify Account…</string>
+	<key>Connect a charger soon, or turn on Low Power Mode.</key>
+	<string>Connect a charger soon, or turn on Low Power Mode.</string>
+	<key>Connect a charger soon.</key>
+	<string>Connect a charger soon.</string>
+	<key>Connected</key>
+	<string>Connected</string>
+	<key>Connections</key>
+	<string>Connections</string>
+	<key>Connect…</key>
+	<string>Connect…</string>
+	<key>Controls and lyrics, no favorites</key>
+	<string>Controls and lyrics, no favorites</string>
+	<key>Copied</key>
+	<string>Copied</string>
+	<key>Copied text and images will appear here.</key>
+	<string>Copied text and images will appear here.</string>
+	<key>Copied text is not kept. Copies are still checked for screenshots while Save Clipboard Screenshots is on.</key>
+	<string>Copied text is not kept. Copies are still checked for screenshots while Save Clipboard Screenshots is on.</string>
+	<key>Copied. It lists versions, settings and MacDynamicIsland's own log, and nothing you played, copied or translated.</key>
+	<string>Copied. It lists versions, settings and Mac Dynamic Island's own log, and nothing you played, copied or translated.</string>
+	<key>Copies are not read or kept. Turning it off emptied the list.</key>
+	<string>Copies are not read or kept. Turning it off emptied the list.</string>
+	<key>Copies of this kind appear here.</key>
+	<string>Copies of this kind appear here.</string>
+	<key>Copy</key>
+	<string>Copy</string>
+	<key>Copy All Lyrics</key>
+	<string>Copy All Lyrics</string>
+	<key>Copy Diagnostics</key>
+	<string>Copy Diagnostics</string>
+	<key>Copy Entry</key>
+	<string>Copy Entry</string>
+	<key>Copy Line</key>
+	<string>Copy Line</string>
+	<key>Copy Translation</key>
+	<string>Copy Translation</string>
+	<key>Copy as Plain Text</key>
+	<string>Copy as Plain Text</string>
+	<key>Could not reach GitHub. Try again later.</key>
+	<string>Could not reach GitHub. Try again later.</string>
+	<key>Couldn't read this file as text.</key>
+	<string>Couldn't read this file as text.</string>
+	<key>Couldn't read: %@</key>
+	<string>Couldn't read: %@</string>
+	<key>Cover</key>
+	<string>Cover</string>
+	<key>Cover Clipboard Rows</key>
+	<string>Cover Clipboard Rows</string>
+	<key>Cover Translate Text</key>
+	<string>Cover Translate Text</string>
+	<key>Covered text shows as moving dots until you click it, and is covered again when the panel closes.</key>
+	<string>Covered text shows as moving dots until you click it, and is covered again when the panel closes.</string>
+	<key>Current Lyric</key>
+	<string>Current Lyric</string>
+	<key>Current Track</key>
+	<string>Current Track</string>
+	<key>Delete These Files</key>
+	<string>Delete These Files</string>
+	<key>Deselect</key>
+	<string>Deselect</string>
+	<key>Detect Language</key>
+	<string>Detect Language</string>
+	<key>Disconnect</key>
+	<string>Disconnect</string>
+	<key>Disconnect Spotify Account</key>
+	<string>Disconnect Spotify Account</string>
+	<key>Disk not connected</key>
+	<string>Disk not connected</string>
+	<key>Dismiss %@</key>
+	<string>Dismiss %@</string>
+	<key>Display Brightness</key>
+	<string>Display Brightness</string>
+	<key>Done</key>
+	<string>Done</string>
+	<key>Download MacDynamicIsland %@</key>
+	<string>Download Mac Dynamic Island %@</string>
+	<key>Downloaded</key>
+	<string>Downloaded</string>
+	<key>Downloaded %@</key>
+	<string>Downloaded %@</string>
+	<key>Downloading %@</key>
+	<string>Downloading %@</string>
+	<key>Downloading %@, %d percent</key>
+	<string>Downloading %@, %d percent</string>
+	<key>Downloading MacDynamicIsland %@…</key>
+	<string>Downloading Mac Dynamic Island %@…</string>
+	<key>Downloads</key>
+	<string>Downloads</string>
+	<key>Drag files to the notch to keep them.</key>
+	<string>Drag files to the notch to keep them.</string>
+	<key>Drop files here to keep them handy.</key>
+	<string>Drop files here to keep them handy.</string>
+	<key>Duration</key>
+	<string>Duration</string>
+	<key>Earlier</key>
+	<string>Earlier</string>
+	<key>Edit Lyrics</key>
+	<string>Edit Lyrics</string>
+	<key>Edit Lyrics for %@</key>
+	<string>Edit Lyrics for %@</string>
+	<key>Edit Lyrics…</key>
+	<string>Edit Lyrics…</string>
+	<key>Edited %@</key>
+	<string>Edited %@</string>
+	<key>Export LRC</key>
+	<string>Export LRC</string>
+	<key>Favorite</key>
+	<string>Favorite</string>
+	<key>Favorites, no sign-in</key>
+	<string>Favorites, no sign-in</string>
+	<key>Files</key>
+	<string>Files</string>
+	<key>Finding lyrics…</key>
+	<string>Finding lyrics…</string>
+	<key>Following your Mac: %@</key>
+	<string>Following your Mac: %@</string>
+	<key>From another Mac</key>
+	<string>From another Mac</string>
+	<key>Full Battery</key>
+	<string>Full Battery</string>
+	<key>Full Battery. You can unplug the charger.</key>
+	<string>Full Battery. You can unplug the charger.</string>
+	<key>Fully Charged</key>
+	<string>Fully Charged</string>
+	<key>General</key>
+	<string>General</string>
+	<key>Get Current Lyric</key>
+	<string>Get Current Lyric</string>
+	<key>Get Current Track</key>
+	<string>Get Current Track</string>
+	<key>Get Started</key>
+	<string>Get Started</string>
+	<key>GitHub did not answer properly. Try again later.</key>
+	<string>GitHub did not answer properly. Try again later.</string>
+	<key>GitHub is limiting checks right now. Try again in an hour.</key>
+	<string>GitHub is limiting checks right now. Try again in an hour.</string>
+	<key>Goes back to the previous track.</key>
+	<string>Goes back to the previous track.</string>
+	<key>Headphones Connecting</key>
+	<string>Headphones Connecting</string>
+	<key>Hidden</key>
+	<string>Hidden</string>
+	<key>Hide</key>
+	<string>Hide</string>
+	<key>Hide Lyrics</key>
+	<string>Hide Lyrics</string>
+	<key>Hide Translation</key>
+	<string>Hide Translation</string>
+	<key>Hide from Screen Recording</key>
+	<string>Hide from Screen Recording</string>
+	<key>History</key>
+	<string>History</string>
+	<key>History is kept in memory and empties when MacDynamicIsland quits. Keep Pinned Items saves only your pins, on this Mac.</key>
+	<string>History is kept in memory and empties when Mac Dynamic Island quits. Keep Pinned Items saves only your pins, on this Mac.</string>
+	<key>History keeps your last 20 translations in memory. Speak reads a translation aloud with the system voice.</key>
+	<string>History keeps your last 20 translations in memory. Speak reads a translation aloud with the system voice.</string>
+	<key>Hover Delay</key>
+	<string>Hover Delay</string>
+	<key>Image</key>
+	<string>Image</string>
+	<key>Images</key>
+	<string>Images</string>
+	<key>Images are kept in memory, like the rest of the history.</key>
+	<string>Images are kept in memory, like the rest of the history.</string>
+	<key>Import Account from Keychain…</key>
+	<string>Import Account from Keychain…</string>
+	<key>Import LRC File…</key>
+	<string>Import LRC File…</string>
+	<key>Import LRC…</key>
+	<string>Import LRC…</string>
+	<key>In the player</key>
+	<string>In the player</string>
+	<key>In use</key>
+	<string>In use</string>
+	<key>Include Images</key>
+	<string>Include Images</string>
+	<key>Increase Contrast</key>
+	<string>Increase Contrast</string>
+	<key>Insert Line After</key>
+	<string>Insert Line After</string>
+	<key>Install</key>
+	<string>Install</string>
+	<key>Installing…</key>
+	<string>Installing…</string>
+	<key>Instrumental</key>
+	<string>Instrumental</string>
+	<key>Jumps the song to this line</key>
+	<string>Jumps the song to this line</string>
+	<key>Just now</key>
+	<string>Just now</string>
+	<key>Keep History</key>
+	<string>Keep History</string>
+	<key>Keep Pinned Items</key>
+	<string>Keep Pinned Items</string>
+	<key>Keep on Shelf</key>
+	<string>Keep on Shelf</string>
+	<key>Keyboard Brightness</key>
+	<string>Keyboard Brightness</string>
+	<key>Keyboard Brightness %@</key>
+	<string>Keyboard Brightness %@</string>
+	<key>Keyboard Shortcuts</key>
+	<string>Keyboard Shortcuts</string>
+	<key>Kind</key>
+	<string>Kind</string>
+	<key>LIVE</key>
+	<string>LIVE</string>
+	<key>Languages this Mac cannot translate itself, such as Uzbek, are sent to MyMemory over the internet.</key>
+	<string>Languages this Mac cannot translate itself, such as Uzbek, are sent to MyMemory over the internet.</string>
+	<key>Later</key>
+	<string>Later</string>
+	<key>Launch at Login</key>
+	<string>Launch at Login</string>
+	<key>Launch at Login failed: %@</key>
+	<string>Launch at Login failed: %@</string>
+	<key>Liked Songs</key>
+	<string>Liked Songs</string>
+	<key>Line %d has a time MacDynamicIsland can't use.</key>
+	<string>Line %d has a time Mac Dynamic Island can't use.</string>
+	<key>Line %d of this file has a time MacDynamicIsland can't read.</key>
+	<string>Line %d of this file has a time Mac Dynamic Island can't read.</string>
+	<key>Links</key>
+	<string>Links</string>
+	<key>Local Lyrics</key>
+	<string>Local Lyrics</string>
+	<key>Local Lyrics Library</key>
+	<string>Local Lyrics Library</string>
+	<key>Lock Screen</key>
+	<string>Lock Screen</string>
+	<key>Look Up Lyrics Online</key>
+	<string>Look Up Lyrics Online</string>
+	<key>Looking for lyrics…</key>
+	<string>Looking for lyrics…</string>
+	<key>Low Battery Warning</key>
+	<string>Low Battery Warning</string>
+	<key>Lyric Band</key>
+	<string>Lyric Band</string>
+	<key>Lyric Delay</key>
+	<string>Lyric Delay</string>
+	<key>Lyric Timing</key>
+	<string>Lyric Timing</string>
+	<key>Lyrics</key>
+	<string>Lyrics</string>
+	<key>Lyrics Earlier</key>
+	<string>Lyrics Earlier</string>
+	<key>Lyrics Later</key>
+	<string>Lyrics Later</string>
+	<key>Lyrics Metadata</key>
+	<string>Lyrics Metadata</string>
+	<key>Lyrics Settings…</key>
+	<string>Lyrics Settings…</string>
+	<key>Lyrics are off.</key>
+	<string>Lyrics are off.</string>
+	<key>Lyrics imported</key>
+	<string>Lyrics imported</string>
+	<key>Lyrics stay on this Mac.</key>
+	<string>Lyrics stay on this Mac.</string>
+	<key>MacDynamicIsland %@</key>
+	<string>Mac Dynamic Island %@</string>
+	<key>MacDynamicIsland %@ is ready</key>
+	<string>Mac Dynamic Island %@ is ready</string>
+	<key>MacDynamicIsland can't update itself from this location.</key>
+	<string>Mac Dynamic Island can't update itself from this location.</string>
+	<key>MacDynamicIsland cannot read a player it is not allowed to control. Allow MacDynamicIsland under Privacy &amp; Security › Automation.</key>
+	<string>Mac Dynamic Island cannot read a player it is not allowed to control. Allow Mac Dynamic Island under Privacy &amp; Security › Automation.</string>
+	<key>MacDynamicIsland can’t see the volume keys yet. Until it can, the Mac shows its own pop-up.</key>
+	<string>Mac Dynamic Island can’t see the volume keys yet. Until it can, the Mac shows its own pop-up.</string>
+	<key>MacDynamicIsland could not open your browser for Spotify sign-in.</key>
+	<string>Mac Dynamic Island could not open your browser for Spotify sign-in.</string>
+	<key>MacDynamicIsland couldn't open the downloaded update.</key>
+	<string>Mac Dynamic Island couldn't open the downloaded update.</string>
+	<key>MacDynamicIsland couldn't reach GitHub.</key>
+	<string>Mac Dynamic Island couldn't reach GitHub.</string>
+	<key>MacDynamicIsland couldn't replace itself in its folder.</key>
+	<string>Mac Dynamic Island couldn't replace itself in its folder.</string>
+	<key>MacDynamicIsland couldn’t reach Spotify.</key>
+	<string>Mac Dynamic Island couldn’t reach Spotify.</string>
+	<key>MacDynamicIsland has been updated. Quit MacDynamicIsland and open it again to finish.</key>
+	<string>Mac Dynamic Island has been updated. Quit Mac Dynamic Island and open it again to finish.</string>
+	<key>MacDynamicIsland has the permission but macOS isn’t passing it the volume and brightness keys yet. Switch Volume and Brightness off and on again; if that doesn’t help, restart the Mac.</key>
+	<string>Mac Dynamic Island has the permission but macOS isn’t passing it the volume and brightness keys yet. Switch Volume and Brightness off and on again; if that doesn’t help, restart the Mac.</string>
+	<key>MacDynamicIsland is running.</key>
+	<string>Mac Dynamic Island is running.</string>
+	<key>MacDynamicIsland is still starting up. Try again in a moment.</key>
+	<string>Mac Dynamic Island is still starting up. Try again in a moment.</string>
+	<key>MacDynamicIsland is up to date</key>
+	<string>Mac Dynamic Island is up to date</string>
+	<key>MacDynamicIsland restarts when it is done.</key>
+	<string>Mac Dynamic Island restarts when it is done.</string>
+	<key>MacDynamicIsland's Now Playing reader answered with nothing while a player was playing. Only Music and Spotify can be seen.</key>
+	<string>Mac Dynamic Island's Now Playing reader answered with nothing while a player was playing. Only Music and Spotify can be seen.</string>
+	<key>MacDynamicIsland's Now Playing reader could not start. Only Music and Spotify can be seen.</key>
+	<string>Mac Dynamic Island's Now Playing reader could not start. Only Music and Spotify can be seen.</string>
+	<key>MacDynamicIsland's Now Playing reader kept stopping. Only Music and Spotify can be seen.</key>
+	<string>Mac Dynamic Island's Now Playing reader kept stopping. Only Music and Spotify can be seen.</string>
+	<key>MagSafe</key>
+	<string>MagSafe</string>
+	<key>Microphone</key>
+	<string>Microphone</string>
+	<key>Microphone Muted</key>
+	<string>Microphone Muted</string>
+	<key>Microphone and Camera</key>
+	<string>Microphone and Camera</string>
+	<key>Microphone and camera in use</key>
+	<string>Microphone and camera in use</string>
+	<key>Microphone in use</key>
+	<string>Microphone in use</string>
+	<key>Microphone in use, muted</key>
+	<string>Microphone in use, muted</string>
+	<key>More Info…</key>
+	<string>More Info…</string>
+	<key>More Lyrics Options</key>
+	<string>More Lyrics Options</string>
+	<key>Move until the line lights with the voice.</key>
+	<string>Move until the line lights with the voice.</string>
+	<key>Moved %d files to the Trash.</key>
+	<string>Moved %d files to the Trash.</string>
+	<key>Moved 1 file to the Trash.</key>
+	<string>Moved 1 file to the Trash.</string>
+	<key>Music</key>
+	<string>Music</string>
+	<key>Music Only</key>
+	<string>Music Only</string>
+	<key>Music volume</key>
+	<string>Music volume</string>
+	<key>Mute Microphone</key>
+	<string>Mute Microphone</string>
+	<key>Muted</key>
+	<string>Muted</string>
+	<key>Needs Show Lyrics</key>
+	<string>Needs Show Lyrics</string>
+	<key>Needs your approval in Login Items.</key>
+	<string>Needs your approval in Login Items.</string>
+	<key>Negative shows lyrics earlier; positive, later.</key>
+	<string>Negative shows lyrics earlier; positive, later.</string>
+	<key>New Tracks</key>
+	<string>New Tracks</string>
+	<key>Next Track</key>
+	<string>Next Track</string>
+	<key>No Dock or menu-bar icon. Click the notch or press %@ to come back.</key>
+	<string>No Dock or menu-bar icon. Click the notch or press %@ to come back.</string>
+	<key>No Dock or menu-bar icon. Click the notch to come back.</key>
+	<string>No Dock or menu-bar icon. Click the notch to come back.</string>
+	<key>No Files</key>
+	<string>No Files</string>
+	<key>No Images</key>
+	<string>No Images</string>
+	<key>No Links</key>
+	<string>No Links</string>
+	<key>No Results for “%@”</key>
+	<string>No Results for “%@”</string>
+	<key>No Text</key>
+	<string>No Text</string>
+	<key>No lyrics for live audio.</key>
+	<string>No lyrics for live audio.</string>
+	<key>No lyrics for this song</key>
+	<string>No lyrics for this song</string>
+	<key>No lyrics found for this song.</key>
+	<string>No lyrics found for this song.</string>
+	<key>No lyrics on this Mac.</key>
+	<string>No lyrics on this Mac.</string>
+	<key>No output devices.</key>
+	<string>No output devices.</string>
+	<key>No translations yet</key>
+	<string>No translations yet</string>
+	<key>None</key>
+	<string>None</string>
+	<key>Not Charging</key>
+	<string>Not Charging</string>
+	<key>Not allowed</key>
+	<string>Not allowed</string>
+	<key>Not asked yet</key>
+	<string>Not asked yet</string>
+	<key>Nothing but update checks leaves your Mac unasked.</key>
+	<string>Nothing but update checks leaves your Mac unasked.</string>
+	<key>Nothing is playing.</key>
+	<string>Nothing is playing.</string>
+	<key>Now</key>
+	<string>Now</string>
+	<key>Now Playing</key>
+	<string>Now Playing</string>
+	<key>Now Playing reader</key>
+	<string>Now Playing reader</string>
+	<key>Off</key>
+	<string>Off</string>
+	<key>On Hold</key>
+	<string>On Hold</string>
+	<key>On this Mac</key>
+	<string>On this Mac</string>
+	<key>On time</key>
+	<string>On time</string>
+	<key>Online</key>
+	<string>Online</string>
+	<key>Online translation is not reachable right now.</key>
+	<string>Online translation is not reachable right now.</string>
+	<key>Only Music and Spotify can be seen right now.</key>
+	<string>Only Music and Spotify can be seen right now.</string>
+	<key>Only the first %@ characters were kept.</key>
+	<string>Only the first %@ characters were kept.</string>
+	<key>Only the first %@ characters were translated online.</key>
+	<string>Only the first %@ characters were translated online.</string>
+	<key>Open</key>
+	<string>Open</string>
+	<key>Open %@</key>
+	<string>Open %@</string>
+	<key>Open Automation Settings…</key>
+	<string>Open Automation Settings…</string>
+	<key>Open Login Items…</key>
+	<string>Open Login Items…</string>
+	<key>Open Lyrics Folder</key>
+	<string>Open Lyrics Folder</string>
+	<key>Open Privacy &amp; Security…</key>
+	<string>Open Privacy &amp; Security…</string>
+	<key>Open Privacy Settings</key>
+	<string>Open Privacy Settings</string>
+	<key>Open Settings</key>
+	<string>Open Settings</string>
+	<key>Open With</key>
+	<string>Open With</string>
+	<key>Open on Hover</key>
+	<string>Open on Hover</string>
+	<key>Open the panel</key>
+	<string>Open the panel</string>
+	<key>Opens MacDynamicIsland's panel at the notch.</key>
+	<string>Opens Mac Dynamic Island's panel at the notch.</string>
+	<key>Opens MacDynamicIsland's panel with the lyrics page for whatever is playing.</key>
+	<string>Opens Mac Dynamic Island's panel with the lyrics page for whatever is playing.</string>
+	<key>Opens the full lyrics</key>
+	<string>Opens the full lyrics</string>
+	<key>Opens the panel</key>
+	<string>Opens the panel</string>
+	<key>Other Services</key>
+	<string>Other Services</string>
+	<key>Output</key>
+	<string>Output</string>
+	<key>Output Button</key>
+	<string>Output Button</string>
+	<key>Output Button puts the sound output menu in the player. Lyric Band is the sung line and the next one, under the title.</key>
+	<string>Output Button puts the sound output menu in the player. Lyric Band is the sung line and the next one, under the title.</string>
+	<key>Page %d of %d, %@</key>
+	<string>Page %d of %d, %@</string>
+	<key>Pages</key>
+	<string>Pages</string>
+	<key>Panel Width</key>
+	<string>Panel Width</string>
+	<key>Paste</key>
+	<string>Paste</string>
+	<key>Pause</key>
+	<string>Pause</string>
+	<key>Pause Stopwatch</key>
+	<string>Pause Stopwatch</string>
+	<key>Pause Timer</key>
+	<string>Pause Timer</string>
+	<key>Paused</key>
+	<string>Paused</string>
+	<key>Permission</key>
+	<string>Permission</string>
+	<key>Pin</key>
+	<string>Pin</string>
+	<key>Pinned</key>
+	<string>Pinned</string>
+	<key>Play</key>
+	<string>Play</string>
+	<key>Play or Pause</key>
+	<string>Play or Pause</string>
+	<key>Playback Position</key>
+	<string>Playback Position</string>
+	<key>Players on This Mac</key>
+	<string>Players on This Mac</string>
+	<key>Playing</key>
+	<string>Playing</string>
+	<key>Power adapter connected</key>
+	<string>Power adapter connected</string>
+	<key>Power adapter connected, charged, %d percent</key>
+	<string>Power adapter connected, charged, %d percent</string>
+	<key>Power adapter connected, charging on hold, %d percent</key>
+	<string>Power adapter connected, charging on hold, %d percent</string>
+	<key>Power adapter connected, not charging, %d percent</key>
+	<string>Power adapter connected, not charging, %d percent</string>
+	<key>Previous Track</key>
+	<string>Previous Track</string>
+	<key>Privacy</key>
+	<string>Privacy</string>
+	<key>Quick Look</key>
+	<string>Quick Look</string>
+	<key>Quit %@</key>
+	<string>Quit %@</string>
+	<key>Quit %@…</key>
+	<string>Quit %@…</string>
+	<key>Quit App…</key>
+	<string>Quit App…</string>
+	<key>Quit MacDynamicIsland</key>
+	<string>Quit Mac Dynamic Island</string>
+	<key>Quit MacDynamicIsland, then replace it in Applications with the new version.</key>
+	<string>Quit Mac Dynamic Island, then replace it in Applications with the new version.</string>
+	<key>Received %@ by AirDrop</key>
+	<string>Received %@ by AirDrop</string>
+	<key>Recent</key>
+	<string>Recent</string>
+	<key>Records a new shortcut. Press Delete to clear it, Escape to cancel.</key>
+	<string>Records a new shortcut. Press Delete to clear it, Escape to cancel.</string>
+	<key>Reduce Motion</key>
+	<string>Reduce Motion</string>
+	<key>Reduce Transparency</key>
+	<string>Reduce Transparency</string>
+	<key>Rehearsal: update from a local folder</key>
+	<string>Rehearsal: update from a local folder</string>
+	<key>Release to add to the Shelf</key>
+	<string>Release to add to the Shelf</string>
+	<key>Remove</key>
+	<string>Remove</string>
+	<key>Remove %@</key>
+	<string>Remove %@</string>
+	<key>Remove 1 item? Its file is untouched.</key>
+	<string>Remove 1 item? Its file is untouched.</string>
+	<key>Remove All</key>
+	<string>Remove All</string>
+	<key>Remove Entry</key>
+	<string>Remove Entry</string>
+	<key>Remove Local Binding</key>
+	<string>Remove Local Binding</string>
+	<key>Remove Lyric Line</key>
+	<string>Remove Lyric Line</string>
+	<key>Remove all %d items? Files are untouched.</key>
+	<string>Remove all %d items? Files are untouched.</string>
+	<key>Remove from Favorites</key>
+	<string>Remove from Favorites</string>
+	<key>Remove from Liked Songs</key>
+	<string>Remove from Liked Songs</string>
+	<key>Remove from Shelf</key>
+	<string>Remove from Shelf</string>
+	<key>Repeat: %@</key>
+	<string>Repeat: %@</string>
+	<key>Report a Problem…</key>
+	<string>Report a Problem…</string>
+	<key>Rescan Local Lyrics</key>
+	<string>Rescan Local Lyrics</string>
+	<key>Reset Lyric Delay</key>
+	<string>Reset Lyric Delay</string>
+	<key>Reset Lyric Timing</key>
+	<string>Reset Lyric Timing</string>
+	<key>Reset Stopwatch</key>
+	<string>Reset Stopwatch</string>
+	<key>Rest as Banner</key>
+	<string>Rest as Banner</string>
+	<key>Restarting MacDynamicIsland…</key>
+	<string>Restarting Mac Dynamic Island…</string>
+	<key>Restore Default Shortcuts</key>
+	<string>Restore Default Shortcuts</string>
+	<key>Resume</key>
+	<string>Resume</string>
+	<key>Resume Stopwatch</key>
+	<string>Resume Stopwatch</string>
+	<key>Resume Timer</key>
+	<string>Resume Timer</string>
+	<key>Returns the lyric line playing right now, if MacDynamicIsland has words for the track.</key>
+	<string>Returns the lyric line playing right now, if Mac Dynamic Island has words for the track.</string>
+	<key>Returns the track and artist MacDynamicIsland is showing.</key>
+	<string>Returns the track and artist Mac Dynamic Island is showing.</string>
+	<key>Save Clipboard Screenshots</key>
+	<string>Save Clipboard Screenshots</string>
+	<key>Save Copy</key>
+	<string>Save Copy</string>
+	<key>Screenshots</key>
+	<string>Screenshots</string>
+	<key>Search</key>
+	<string>Search</string>
+	<key>Search Again</key>
+	<string>Search Again</string>
+	<key>Search Online</key>
+	<string>Search Online</string>
+	<key>Seconds</key>
+	<string>Seconds</string>
+	<key>Select</key>
+	<string>Select</string>
+	<key>Selected</key>
+	<string>Selected</string>
+	<key>Send to a nearby device</key>
+	<string>Send to a nearby device</string>
+	<key>Sends the title, artist, album and length to LRCLIB.</key>
+	<string>Sends the title, artist, album and length to LRCLIB.</string>
+	<key>Sends this text, and what you type next in these languages, to MyMemory over the internet.</key>
+	<string>Sends this text, and what you type next in these languages, to MyMemory over the internet.</string>
+	<key>Set Lyric Delay</key>
+	<string>Set Lyric Delay</string>
+	<key>Settings</key>
+	<string>Settings</string>
+	<key>Settings sections</key>
+	<string>Settings sections</string>
+	<key>Settings › Music says why, with Try Again.</key>
+	<string>Settings › Music says why, with Try Again.</string>
+	<key>Settings…</key>
+	<string>Settings…</string>
+	<key>Shelf</key>
+	<string>Shelf</string>
+	<key>Shelf, %d items</key>
+	<string>Shelf, %d items</string>
+	<key>Shelf, 1 item</key>
+	<string>Shelf, 1 item</string>
+	<key>Shifts every lyric in time. Negative shows lyrics earlier; positive, later.</key>
+	<string>Shifts every lyric in time. Negative shows lyrics earlier; positive, later.</string>
+	<key>Shortcuts</key>
+	<string>Shortcuts</string>
+	<key>Show</key>
+	<string>Show</string>
+	<key>Show %@</key>
+	<string>Show %@</string>
+	<key>Show Lyrics</key>
+	<string>Show Lyrics</string>
+	<key>Show MacDynamicIsland</key>
+	<string>Show Mac Dynamic Island</string>
+	<key>Show Screen Captures</key>
+	<string>Show Screen Captures</string>
+	<key>Show Screenshots Folder</key>
+	<string>Show Screenshots Folder</string>
+	<key>Show Translation</key>
+	<string>Show Translation</string>
+	<key>Show in Finder</key>
+	<string>Show in Finder</string>
+	<key>Show next line early</key>
+	<string>Show next line early</string>
+	<key>Show on Lock Screen</key>
+	<string>Show on Lock Screen</string>
+	<key>Show the clipboard</key>
+	<string>Show the clipboard</string>
+	<key>Show the lyrics</key>
+	<string>Show the lyrics</string>
+	<key>Shuffle</key>
+	<string>Shuffle</string>
+	<key>Sign in for Liked Songs</key>
+	<string>Sign in for Liked Songs</string>
+	<key>Skips to the next track.</key>
+	<string>Skips to the next track.</string>
+	<key>Software Update</key>
+	<string>Software Update</string>
+	<key>Solid</key>
+	<string>Solid</string>
+	<key>Something is playing that Music Only keeps off the island.</key>
+	<string>Something is playing that Music Only keeps off the island.</string>
+	<key>Sound</key>
+	<string>Sound</string>
+	<key>Sound Output</key>
+	<string>Sound Output</string>
+	<key>Sound Settings…</key>
+	<string>Sound Settings…</string>
+	<key>Speak</key>
+	<string>Speak</string>
+	<key>Speak Button</key>
+	<string>Speak Button</string>
+	<key>Spotify asks for Premium on MacDynamicIsland’s registration.</key>
+	<string>Spotify asks for Premium on Mac Dynamic Island’s registration.</string>
+	<key>Spotify doesn’t allow MacDynamicIsland to sign in this way.</key>
+	<string>Spotify doesn’t allow Mac Dynamic Island to sign in this way.</string>
+	<key>Spotify doesn’t recognise MacDynamicIsland’s registration.</key>
+	<string>Spotify doesn’t recognise Mac Dynamic Island’s registration.</string>
+	<key>Spotify ended MacDynamicIsland’s access. Connect again.</key>
+	<string>Spotify ended Mac Dynamic Island’s access. Connect again.</string>
+	<key>Spotify had a problem. Try again later.</key>
+	<string>Spotify had a problem. Try again later.</string>
+	<key>Spotify hasn’t admitted this account to MacDynamicIsland yet.</key>
+	<string>Spotify hasn’t admitted this account to Mac Dynamic Island yet.</string>
+	<key>Spotify is busy right now. Try again in a minute.</key>
+	<string>Spotify is busy right now. Try again in a minute.</string>
+	<key>Spotify isn’t answering (HTTP %ld). Try again later.</key>
+	<string>Spotify isn’t answering (HTTP %ld). Try again later.</string>
+	<key>Spotify refused the permissions MacDynamicIsland asked for.</key>
+	<string>Spotify refused the permissions Mac Dynamic Island asked for.</string>
+	<key>Spotify refused this account.</key>
+	<string>Spotify refused this account.</string>
+	<key>Spotify said: %@</key>
+	<string>Spotify said: %@</string>
+	<key>Spotify said: %@ (HTTP %ld)</key>
+	<string>Spotify said: %@ (HTTP %ld)</string>
+	<key>Spotify sign-in did not finish. Try connecting again.</key>
+	<string>Spotify sign-in did not finish. Try connecting again.</string>
+	<key>Spotify sign-in was cancelled.</key>
+	<string>Spotify sign-in was cancelled.</string>
+	<key>Spotify signed you in, but MacDynamicIsland could not save the account on this Mac.</key>
+	<string>Spotify signed you in, but Mac Dynamic Island could not save the account on this Mac.</string>
+	<key>Spotify volume</key>
+	<string>Spotify volume</string>
+	<key>Standard</key>
+	<string>Standard</string>
+	<key>Start a song in Music or Spotify, or open one here.</key>
+	<string>Start a song in Music or Spotify, or open one here.</string>
+	<key>Stop Speaking</key>
+	<string>Stop Speaking</string>
+	<key>Stopwatch</key>
+	<string>Stopwatch</string>
+	<key>Stopwatch paused, %@</key>
+	<string>Stopwatch paused, %@</string>
+	<key>Stopwatch, %@</key>
+	<string>Stopwatch, %@</string>
+	<key>Swap Languages</key>
+	<string>Swap Languages</string>
+	<key>Swipe sideways for the Shelf, Clipboard and Translate.</key>
+	<string>Swipe sideways for the Shelf, Clipboard and Translate.</string>
+	<key>Swipe to Open and Close</key>
+	<string>Swipe to Open and Close</string>
+	<key>Sync</key>
+	<string>Sync</string>
+	<key>Sync Here</key>
+	<string>Sync Here</string>
+	<key>Text</key>
+	<string>Text</string>
+	<key>Text to translate</key>
+	<string>Text to translate</string>
+	<key>The Shelf holds %d, so the %d oldest left it. Their files are untouched.</key>
+	<string>The Shelf holds %d, so the %d oldest left it. Their files are untouched.</string>
+	<key>The Shelf holds %d, so the oldest card left it. Its file is untouched.</key>
+	<string>The Shelf holds %d, so the oldest card left it. Its file is untouched.</string>
+	<key>The account was not imported. Try again, or connect it anew.</key>
+	<string>The account was not imported. Try again, or connect it anew.</string>
+	<key>The card waits as a slim banner under the clock; click it to open.</key>
+	<string>The card waits as a slim banner under the clock; click it to open.</string>
+	<key>The clipboard has no text.</key>
+	<string>The clipboard has no text.</string>
+	<key>The download didn't match MacDynamicIsland's signature, so it was deleted.</key>
+	<string>The download didn't match Mac Dynamic Island's signature, so it was deleted.</string>
+	<key>The downloaded app isn't a valid MacDynamicIsland update.</key>
+	<string>The downloaded app isn't a valid Mac Dynamic Island update.</string>
+	<key>The island shows</key>
+	<string>The island shows</string>
+	<key>The island's one-line lyric turns to the next line a little before it is sung; Auto gives longer lines more time. Highlight timing does not change.</key>
+	<string>The island's one-line lyric turns to the next line a little before it is sung; Auto gives longer lines more time. Highlight timing does not change.</string>
+	<key>The limit is %@ characters.</key>
+	<string>The limit is %@ characters.</string>
+	<key>The on-device model is still downloading.</key>
+	<string>The on-device model is still downloading.</string>
+	<key>The sign-in expired before it finished. Try Connect again.</key>
+	<string>The sign-in expired before it finished. Try Connect again.</string>
+	<key>The translation could not be completed.</key>
+	<string>The translation could not be completed.</string>
+	<key>The update couldn't be installed.</key>
+	<string>The update couldn't be installed.</string>
+	<key>There isn't enough space on the disk.</key>
+	<string>There isn't enough space on the disk.</string>
+	<key>These lyrics are timed for a longer version of the song and may run late. Right-click the line being sung and choose Sync Here.</key>
+	<string>These lyrics are timed for a longer version of the song and may run late. Right-click the line being sung and choose Sync Here.</string>
+	<key>These players always show, except Telegram, which shows songs but not videos. Any other app shows when it says it is playing audio.</key>
+	<string>These players always show, except Telegram, which shows songs but not videos. Any other app shows when it says it is playing audio.</string>
+	<key>These players always show. Any other app shows when it says it is playing audio.</key>
+	<string>These players always show. Any other app shows when it says it is playing audio.</string>
+	<key>This LRC file is invalid.</key>
+	<string>This LRC file is invalid.</string>
+	<key>This Mac does not support Apple Intelligence.</key>
+	<string>This Mac does not support Apple Intelligence.</string>
+	<key>This Track</key>
+	<string>This Track</string>
+	<key>This file has no timed lyrics.</key>
+	<string>This file has no timed lyrics.</string>
+	<key>This text could not be translated.</key>
+	<string>This text could not be translated.</string>
+	<key>This text is too long to translate at once. Shorten it and try again.</key>
+	<string>This text is too long to translate at once. Shorten it and try again.</string>
+	<key>This track has no title to look up.</key>
+	<string>This track has no title to look up.</string>
+	<key>This update can only be installed from its download page.</key>
+	<string>This update can only be installed from its download page.</string>
+	<key>This version of macOS closed the Now Playing route. Only Music and Spotify can be seen.</key>
+	<string>This version of macOS closed the Now Playing route. Only Music and Spotify can be seen.</string>
+	<key>Timer</key>
+	<string>Timer</string>
+	<key>Timer done</key>
+	<string>Timer done</string>
+	<key>Timer paused, %@ left</key>
+	<string>Timer paused, %@ left</string>
+	<key>Timer, %@ left</key>
+	<string>Timer, %@ left</string>
+	<key>Timestamp</key>
+	<string>Timestamp</string>
+	<key>Tinted</key>
+	<string>Tinted</string>
+	<key>Title</key>
+	<string>Title</string>
+	<key>Today</key>
+	<string>Today</string>
+	<key>Today's free online translations are used up.</key>
+	<string>Today's free online translations are used up.</string>
+	<key>Toggles playback of whatever MacDynamicIsland is showing.</key>
+	<string>Toggles playback of whatever Mac Dynamic Island is showing.</string>
+	<key>Translate</key>
+	<string>Translate</string>
+	<key>Translate Clipboard</key>
+	<string>Translate Clipboard</string>
+	<key>Translate From</key>
+	<string>Translate From</string>
+	<key>Translate Lyrics</key>
+	<string>Translate Lyrics</string>
+	<key>Translate Online</key>
+	<string>Translate Online</string>
+	<key>Translate To</key>
+	<string>Translate To</string>
+	<key>Translate the clipboard</key>
+	<string>Translate the clipboard</string>
+	<key>Translated on this Mac</key>
+	<string>Translated on this Mac</string>
+	<key>Translated on this Mac. Nothing is sent over the internet.</key>
+	<string>Translated on this Mac. Nothing is sent over the internet.</string>
+	<key>Translated online by MyMemory</key>
+	<string>Translated online by MyMemory</string>
+	<key>Translating…</key>
+	<string>Translating…</string>
+	<key>Translation</key>
+	<string>Translation</string>
+	<key>Translation Languages…</key>
+	<string>Translation Languages…</string>
+	<key>Translation on this Mac needs macOS 26 or newer. Turning on Translate Online sends this text to MyMemory.</key>
+	<string>Translation on this Mac needs macOS 26 or newer. Turning on Translate Online sends this text to MyMemory.</string>
+	<key>Translations stay on this Mac.</key>
+	<string>Translations stay on this Mac.</string>
+	<key>Transparent</key>
+	<string>Transparent</string>
+	<key>Try Again</key>
+	<string>Try Again</string>
+	<key>Turn On</key>
+	<string>Turn On</string>
+	<key>Turn On Translate Online</key>
+	<string>Turn On Translate Online</string>
+	<key>Turn on Apple Intelligence to translate.</key>
+	<string>Turn on Apple Intelligence to translate.</string>
+	<key>Type Shortcut</key>
+	<string>Type Shortcut</string>
+	<key>Type or paste text</key>
+	<string>Type or paste text</string>
+	<key>Unassigned timing corrections</key>
+	<string>Unassigned timing corrections</string>
+	<key>Unlock your Mac to open MacDynamicIsland.</key>
+	<string>Unlock your Mac to open Mac Dynamic Island.</string>
+	<key>Unmute Microphone</key>
+	<string>Unmute Microphone</string>
+	<key>Unpin</key>
+	<string>Unpin</string>
+	<key>Update Now</key>
+	<string>Update Now</string>
+	<key>Update available</key>
+	<string>Update available</string>
+	<key>Update available · %@</key>
+	<string>Update available · %@</string>
+	<key>Updates come from a folder on this Mac.</key>
+	<string>Updates come from a folder on this Mac.</string>
+	<key>Use Online</key>
+	<string>Use Online</string>
+	<key>Verifying…</key>
+	<string>Verifying…</string>
+	<key>Version %@</key>
+	<string>Version %@</string>
+	<key>Videos and films stay off the island.</key>
+	<string>Videos and films stay off the island.</string>
+	<key>Volume</key>
+	<string>Volume</string>
+	<key>Volume %@</key>
+	<string>Volume %@</string>
+	<key>Volume and Brightness</key>
+	<string>Volume and Brightness</string>
+	<key>Volume and Brightness replaces the Mac’s own pop-up and needs Accessibility permission.</key>
+	<string>Volume and Brightness replaces the Mac’s own pop-up and needs Accessibility permission.</string>
+	<key>Welcome</key>
+	<string>Welcome</string>
+	<key>Word Karaoke</key>
+	<string>Word Karaoke</string>
+	<key>Yesterday</key>
+	<string>Yesterday</string>
+	<key>You can unplug the charger.</key>
+	<string>You can unplug the charger.</string>
+	<key>macOS blocked MacDynamicIsland's Now Playing reader. Only Music and Spotify can be seen until it loads.</key>
+	<string>macOS blocked Mac Dynamic Island's Now Playing reader. Only Music and Spotify can be seen until it loads.</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy, so nothing new is kept.</key>
+	<string>macOS is not letting Mac Dynamic Island read what you copy, so nothing new is kept.</string>
+	<key>macOS is not letting MacDynamicIsland read what you copy.</key>
+	<string>macOS is not letting Mac Dynamic Island read what you copy.</string>
+	<key>macOS would not register %@. Choose another shortcut.</key>
+	<string>macOS would not register %@. Choose another shortcut.</string>
+	<key>↩ Copy</key>
+	<string>↩ Copy</string>
+</dict>
+</plist>

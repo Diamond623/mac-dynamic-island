@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Mac Dynamic Island 会向“音乐”和 Spotify 获取随机播放、重复播放及精确的播放进度，可在歌词页调节音量，并在无法读取“正在播放”时控制这两个播放器。</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Mac Dynamic Island 读取网易云音乐的输出音量，让灵动岛节奏条随音乐跳动。音频不会被保存。</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Mac Dynamic Island 会显示保存在桌面的新截屏和录屏，以及你从桌面放入暂存架的文件，并读取你添加的桌面歌词文件夹。</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Mac Dynamic Island 会显示你从“文稿”放入暂存架的文件，并读取你添加的“文稿”歌词文件夹。</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Mac Dynamic Island 会显示你从“下载”放入暂存架的文件，并读取你添加的“下载”歌词文件夹。</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Mac Dynamic Island 会显示你从网络宗卷放入暂存架的文件，并读取你添加的网络歌词文件夹。</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>Mac Dynamic Island 会显示你从外置磁盘放入暂存架的文件，并读取你添加的外置磁盘歌词文件夹。</string>
+</dict>
+</plist>
